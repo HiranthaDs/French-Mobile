@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Product Details - FRENCH MOBILE Shop</title>
+  <meta name="title" content="Product Details - FRENCH MOBILE Shop" />
+  <meta name="description" content="View product details, prices, images, variants and related products at FRENCH MOBILE Sri Lanka." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#E8732A" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  
+  <style>
+    :root {
+      --brand: #E8732A;
+      --brand-hover: #D66522;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --soft: #F1F5F9;
+      --soft2: #F8FAFC;
+      --danger: #EF4444;
+      --success: #25D366;
+      --shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+      --shadow2: 0 28px 80px rgba(15, 23, 42, 0.12);
+      --radius: 24px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    html, body { margin: 0; min-height: 100%; overflow-x: hidden; }
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    img { max-width: 100%; display: block; }
+    svg { width: 1em; height: 1em; }
+    .container { width: min(1240px, calc(100% - 32px)); margin: 0 auto; }
+    .desktop-only { display: none; }
+    .mobile-only { display: inline-flex; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+      box-shadow: 0 8px 35px rgba(15, 23, 42, 0.04);
+    }
+    .nav-inner { height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .brand-area { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .icon-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: #475569;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.22s ease;
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.04);
+      flex: 0 0 auto;
+    }
+    .icon-btn:hover { color: var(--brand); border-color: rgba(232, 115, 42, 0.38); transform: translateY(-1px); }
+    .brand-link { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    
+    .logo-wrap {
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+    }
+    .logo-wrap img { width: 100%; height: 100%; object-fit: contain; }
+    .brand-title { display: none; font-weight: 900; letter-spacing: -0.04em; color: #0f172a; white-space: nowrap; }
+    .nav-links { display: none; align-items: center; gap: 24px; height: 100%; }
+    .nav-link { height: 66px; display: inline-flex; align-items: center; color: #475569; font-size: 14px; font-weight: 800; transition: color 0.2s ease; white-space: nowrap; }
+    .nav-link:hover { color: var(--brand); }
+    .cart-btn { position: relative; }
+    .cart-count {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      width: 19px;
+      height: 19px;
+      border-radius: 999px;
+      background: var(--brand);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 2px #fff;
+    }
+
+    .skeleton-box {
+      background-color: #e2e8f0 !important;
+      background-image: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.7) 40%, rgba(255, 255, 255, 0.7) 60%, rgba(255, 255, 255, 0) 100%) !important;
+      background-size: 200% 100% !important;
+      animation: skeleton-shimmer 1.4s infinite linear !important;
+      border: 1px solid rgba(226, 232, 240, 0.5) !important;
+      box-shadow: none !important;
+      color: transparent !important;
+      position: relative;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .skeleton-box * { display: none !important; }
+    .skeleton-box::after, .skeleton-box::before { display: none !important; }
+    @keyframes skeleton-shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .skeleton-text { border-radius: 4px; border: none !important; }
+    .sk-title { height: clamp(26px, 7vw, 42px); border-radius: 12px; }
+    .sk-badge { height: 26px; border-radius: 999px; }
+    .skeleton-box.price-card { height: 110px; }
+    .skeleton-box.description-box { height: 160px; }
+    .skeleton-box.feature-item { height: 74px; }
+    .skeleton-box.related-card { height: 280px; }
+    @media (min-width: 760px) {
+      .skeleton-box.price-card { height: 125px; }
+      .skeleton-box.related-card { height: 320px; }
+    }
+
+    .error-shell { min-height: calc(100vh - 66px); display: grid; place-items: center; padding: 28px 16px; text-align: center; }
+    .error-card { width: min(620px, 100%); border: 1px solid var(--line); background: #fff; border-radius: 28px; padding: 34px 24px; box-shadow: var(--shadow); }
+    .error-icon { width: 70px; height: 70px; margin: 0 auto 18px; border-radius: 50%; display: grid; place-items: center; background: #fff7ed; color: var(--brand); font-size: 30px; font-weight: 900; }
+    .error-card h1 { margin: 0 0 8px; font-size: clamp(24px, 4vw, 34px); letter-spacing: -0.04em; }
+    .error-card p { margin: 0 auto 22px; color: var(--muted); line-height: 1.65; font-weight: 600; max-width: 480px; }
+
+    .product-page { padding: 0 0 36px; }
+    .product-shell { display: grid; gap: 0; background: #fff; border-bottom: 1px solid var(--line); }
+    .gallery-panel { background: #fff; }
+    .main-image-box { position: relative; width: 100%; aspect-ratio: 1 / 1; background: radial-gradient(circle at center, #ffffff 0%, #f8fafc 58%, #f1f5f9 100%); border-bottom: 1px solid var(--line); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .main-image-box img { width: 100%; height: 100%; object-fit: contain; padding: 22px; mix-blend-mode: multiply; animation: fadeIn 0.25s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: scale(0.98); } to { opacity: 1; transform: scale(1); } }
+    .discount-badge, .condition-badge, .status-badge { position: absolute; top: 16px; border-radius: 999px; padding: 7px 11px; font-size: 11px; font-weight: 900; letter-spacing: 0.02em; box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12); }
+    .discount-badge { left: 16px; background: var(--brand); color: #fff; }
+    .condition-badge { right: 16px; background: rgba(15, 23, 42, 0.9); color: #fff; backdrop-filter: blur(10px); }
+    .status-badge { left: 16px; top: 54px; background: #fee2e2; color: #b91c1c; }
+    .thumb-row { display: flex; gap: 10px; padding: 12px 16px 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .thumb-row::-webkit-scrollbar { display: none; }
+    .thumb-btn { flex: 0 0 66px; width: 66px; height: 66px; border-radius: 16px; border: 2px solid var(--line); background: #fff; padding: 5px; overflow: hidden; transition: 0.2s ease; scroll-snap-align: start; }
+    .thumb-btn img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+    .thumb-btn.active { border-color: var(--brand); box-shadow: 0 0 0 4px rgba(232, 115, 42, 0.13); }
+    
+    .details-panel { padding: 22px 16px 92px; }
+    .breadcrumb { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 12px; color: #94a3b8; font-weight: 800; margin-bottom: 16px; }
+    .breadcrumb a { color: #64748b; transition: color 0.2s ease; }
+    .breadcrumb a:hover { color: var(--brand); }
+    .brand-badge { display: inline-flex; width: fit-content; align-items: center; gap: 8px; background: #fff7ed; color: var(--brand); border: 1px solid #fed7aa; border-radius: 999px; padding: 7px 12px; font-size: 11px; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
+    .product-title { margin: 0; font-size: clamp(26px, 7vw, 56px); line-height: 0.98; letter-spacing: -0.065em; font-weight: 950; color: #0f172a; }
+    .meta-line { margin: 12px 0 0; color: var(--muted); font-size: 13px; font-weight: 700; line-height: 1.6; }
+    
+    .price-card { margin-top: 20px; border-radius: 24px; border: 1px solid rgba(226, 232, 240, 0.95); background: linear-gradient(135deg, #fff 0%, #fff7ed 100%); padding: 20px; box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05); }
+    .price-label { font-size: 11px; color: #64748b; font-weight: 900; text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 6px; }
+    .price-row { display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+    .current-price { font-size: clamp(28px, 8vw, 46px); line-height: 1; color: #0f172a; font-weight: 950; letter-spacing: -0.05em; }
+    .old-price { color: #94a3b8; text-decoration: line-through; font-size: 15px; font-weight: 800; margin-bottom: 4px; }
+    .save-pill { display: inline-flex; color: #fff; background: var(--brand); font-weight: 900; border-radius: 999px; padding: 6px 10px; font-size: 11px; margin-top: 10px; }
+
+    .variant-box { margin-top: 22px; }
+    .section-title { margin: 0 0 12px; color: #0f172a; font-size: 12px; text-transform: uppercase; font-weight: 950; letter-spacing: 0.14em; }
+    .variant-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .variant-btn { min-height: 82px; text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 18px; padding: 12px; transition: 0.2s ease; box-shadow: 0 8px 20px rgba(15, 23, 42, 0.035); }
+    .variant-btn strong { display: block; color: #0f172a; font-size: 13px; font-weight: 950; margin-bottom: 3px; }
+    .variant-btn span { display: block; color: #64748b; font-size: 11px; font-weight: 800; }
+    .variant-btn .v-price { margin-top: 8px; padding-top: 8px; border-top: 1px solid #f1f5f9; color: #0f172a; font-weight: 950; font-size: 12px; }
+    .variant-btn .v-old { color: #94a3b8; text-decoration: line-through; font-size: 10px; margin-right: 4px; }
+    .variant-btn.active { border-color: var(--brand); background: #fff7ed; box-shadow: 0 0 0 4px rgba(232, 115, 42, 0.12); }
+    .variant-btn.active strong, .variant-btn.active .v-price { color: var(--brand); }
+    
+    .description-box { margin-top: 22px; border: 1px solid var(--line); background: #fff; border-radius: 24px; padding: 18px; line-height: 1.75; color: #475569; font-size: 14px; font-weight: 560; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.035); }
+    .desc-content { white-space: pre-line; }
+    .read-more-btn { background: none; border: none; color: var(--brand); font-weight: 800; font-size: 14px; padding: 8px 0 0 0; margin-top: 8px; cursor: pointer; display: inline-block; transition: 0.2s ease; }
+    .read-more-btn:hover { color: var(--brand-hover); }
+
+    /* Modern Payment Options UI */
+    .payment-options-section { margin-top: 22px; }
+    .payment-options { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+    .pay-option { flex: 1; display: flex; align-items: center; gap: 12px; background: #ffffff; border: 1px solid rgba(226, 232, 240, 0.8); border-radius: 18px; padding: 14px 16px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.02); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .pay-option:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); border-color: rgba(232, 115, 42, 0.25); }
+    .pay-logo-wrap { display: flex; align-items: center; justify-content: center; width: 46px; height: 36px; border-radius: 10px; background: #f8fafc; border: 1px solid #f1f5f9; flex-shrink: 0; padding: 6px; }
+    .pay-details { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .pay-title { font-size: 10px; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .pay-amount { font-size: 14px; font-weight: 950; color: #0f172a; line-height: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .feature-grid { display: grid; gap: 12px; margin-top: 22px; }
+    .feature-item { position: relative; display: flex; align-items: center; gap: 13px; padding: 14px; border: 1px solid rgba(226,232,240,0.95); background: linear-gradient(135deg, rgba(255,255,255,0.96), rgba(248,250,252,0.92)), radial-gradient(circle at 0% 0%, rgba(232,115,42,0.08), transparent 42%); border-radius: 22px; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.045); overflow: hidden; transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease; }
+    .feature-item::after { content: ''; position: absolute; top: -32px; right: -28px; width: 86px; height: 86px; border-radius: 999px; background: rgba(232,115,42,0.055); pointer-events: none; }
+    .feature-item:hover { transform: translateY(-2px); border-color: rgba(232,115,42,0.3); box-shadow: 0 18px 40px rgba(15,23,42,0.075); }
+    .feature-icon { width: 46px; height: 46px; border-radius: 17px; display: grid; place-items: center; flex: 0 0 auto; font-size: 22px; color: #fff; background: linear-gradient(145deg, #E8732A, #FB923C); box-shadow: 0 12px 24px rgba(232,115,42,0.22), inset 0 1px 0 rgba(255,255,255,0.35); }
+    .feature-icon svg { width: 22px; height: 22px; }
+    .feature-copy { min-width: 0; position: relative; z-index: 1; }
+    .feature-copy strong { display: block; font-size: 13px; color: #0f172a; font-weight: 950; letter-spacing: -0.02em; }
+    .feature-copy span { display: block; font-size: 12px; color: var(--muted); font-weight: 700; margin-top: 3px; line-height: 1.35; }
+    .feature-item.feature-available .feature-icon { background: linear-gradient(145deg, #16A34A, #22C55E); box-shadow: 0 12px 24px rgba(34,197,94,0.2), inset 0 1px 0 rgba(255,255,255,0.35); }
+    .feature-item.feature-soldout .feature-icon { background: linear-gradient(145deg, #EF4444, #FB7185); box-shadow: 0 12px 24px rgba(239,68,68,0.18), inset 0 1px 0 rgba(255,255,255,0.35); }
+    
+    .cta-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; padding: 12px 14px calc(12px + env(safe-area-inset-bottom)); background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); border-top: 1px solid var(--line); box-shadow: 0 -18px 40px rgba(15, 23, 42, 0.08); display: flex; gap: 10px; }
+    .btn { border: 0; border-radius: 16px; padding: 14px 16px; font-weight: 950; letter-spacing: 0.07em; text-transform: uppercase; display: inline-flex; align-items: center; justify-content: center; gap: 9px; transition: 0.22s ease; min-height: 50px; }
+    .btn-primary { background: var(--brand); color: #fff; box-shadow: 0 12px 28px rgba(232, 115, 42, 0.28); flex: 1 1 auto; }
+    .btn-primary:hover { background: var(--brand-hover); transform: translateY(-1px); }
+    .btn-primary:disabled { background: #e2e8f0; color: #94a3b8; cursor: not-allowed; box-shadow: none; transform: none; }
+    .btn-whatsapp { background: var(--success); color: #fff; width: 54px; flex: 0 0 54px; box-shadow: 0 12px 28px rgba(37, 211, 102, 0.25); }
+    .btn-secondary { background: #fff; color: #0f172a; border: 1px solid var(--line); box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04); }
+    .btn-secondary:hover { border-color: rgba(232, 115, 42, 0.45); color: var(--brand); }
+
+    .related-section { padding: 34px 0 54px; border-top: 1px solid var(--line); background: linear-gradient(180deg, #fff 0%, var(--bg) 100%); }
+    .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+    .section-head h2 { margin: 0; font-size: clamp(24px, 5vw, 38px); letter-spacing: -0.055em; font-weight: 950; color: #0f172a; }
+    .section-head p { margin: 6px 0 0; color: var(--muted); font-size: 13px; font-weight: 700; }
+    .slide-controls { display: none; gap: 8px; }
+    .slider-wrap { position: relative; margin-left: max(16px, calc((100vw - 1240px) / 2)); }
+    .slider-scroll { overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding: 2px 16px 22px 0; }
+    .slider-scroll::-webkit-scrollbar { display: none; }
+    .slider-track { display: flex; gap: 13px; width: max-content; }
+    .related-card { width: min(46vw, 220px); scroll-snap-align: start; background: #fff; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.055); transition: 0.25s ease; cursor: pointer; }
+    .related-card:hover { transform: translateY(-4px); border-color: rgba(232, 115, 42, 0.4); box-shadow: 0 20px 44px rgba(15, 23, 42, 0.09); }
+    .related-img { aspect-ratio: 1 / 1.1; background: #f8fafc; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; justify-content: center; padding: 15px; position: relative; }
+    .related-img img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; transition: 0.45s ease; }
+    .related-card:hover .related-img img { transform: scale(1.08); }
+    .related-body { padding: 13px; }
+    .related-brand { color: var(--brand); font-size: 9px; font-weight: 950; text-transform: uppercase; letter-spacing: 0.14em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .related-name { margin: 6px 0 6px; min-height: 38px; color: #0f172a; font-weight: 900; font-size: 13px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .related-old { color: #94a3b8; font-size: 10px; font-weight: 800; text-decoration: line-through; }
+    .related-price { color: #0f172a; font-size: 15px; font-weight: 950; letter-spacing: -0.03em; }
+    .slider-hint { color: var(--muted); font-size: 12px; font-weight: 700; margin-top: 2px; }
+
+    /* Footer */
+    .footer { background: #fff; border-top: 1px solid var(--line); padding: 42px 0 98px; color: #64748b; }
+    .footer-grid { display: grid; gap: 28px; }
+    .footer-brand { display: flex; align-items: center; gap: 12px; color: #0f172a; font-size: 20px; font-weight: 950; letter-spacing: -0.04em; }
+    .footer p { line-height: 1.7; font-size: 13px; font-weight: 600; }
+    .footer h3 { margin: 0 0 14px; color: #0f172a; font-size: 12px; font-weight: 950; letter-spacing: 0.14em; text-transform: uppercase; }
+    .footer-list { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; font-size: 13px; font-weight: 750; }
+    .footer-list a:hover { color: var(--brand); }
+    .footer-bottom { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 20px; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; font-size: 12px; font-weight: 700; }
+    .socials { display: flex; gap: 12px; margin-top: 14px; }
+    .socials a { width: 38px; height: 38px; border-radius: 999px; border: 1px solid var(--line); display: grid; place-items: center; color: #64748b; }
+    .socials a:hover { color: var(--brand); border-color: rgba(232, 115, 42, 0.35); }
+
+    .mobile-drawer, .cart-drawer { position: fixed; inset: 0; z-index: 100; pointer-events: none; }
+    .drawer-backdrop { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.42); opacity: 0; transition: 0.22s ease; backdrop-filter: blur(5px); }
+    .drawer-panel { position: absolute; top: 0; bottom: 0; background: #fff; box-shadow: var(--shadow2); transform: translateX(-105%); transition: 0.28s cubic-bezier(0.16, 1, 0.3, 1); display: flex; flex-direction: column; overflow: hidden; }
+    .mobile-drawer .drawer-panel { left: 0; width: min(88vw, 380px); border-right: 1px solid var(--line); }
+    .cart-drawer .drawer-panel { right: 0; width: min(92vw, 440px); transform: translateX(105%); border-left: 1px solid var(--line); }
+    .mobile-drawer.open, .cart-drawer.open { pointer-events: auto; }
+    .mobile-drawer.open .drawer-backdrop, .cart-drawer.open .drawer-backdrop { opacity: 1; }
+    .mobile-drawer.open .drawer-panel, .cart-drawer.open .drawer-panel { transform: translateX(0); }
+    .drawer-head { height: 66px; padding: 0 16px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; background: #f8fafc; }
+    .drawer-body { flex: 1; overflow-y: auto; padding: 16px; }
+    .menu-search { position: relative; margin-bottom: 16px; }
+    .menu-search input { width: 100%; border: 1px solid var(--line); border-radius: 16px; background: #fff; padding: 13px 14px; outline: none; font-size: 14px; font-weight: 700; }
+    .menu-search input:focus { border-color: var(--brand); box-shadow: 0 0 0 4px rgba(232, 115, 42, 0.12); }
+    .menu-section-title { margin: 18px 0 10px; color: #94a3b8; font-size: 11px; font-weight: 950; letter-spacing: 0.14em; text-transform: uppercase; }
+    .menu-link, .suggestion-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px; border: 1px solid var(--line); border-radius: 16px; background: #fff; margin-bottom: 8px; font-weight: 850; color: #334155; text-align: left; }
+    .menu-link:hover, .suggestion-row:hover { border-color: rgba(232, 115, 42, 0.35); color: var(--brand); }
+    .suggestion-row { justify-content: flex-start; cursor: pointer; }
+    .suggestion-img { width: 44px; height: 44px; border-radius: 12px; background: #f8fafc; border: 1px solid var(--line); overflow: hidden; display: grid; place-items: center; flex: 0 0 auto; }
+    .suggestion-img img { width: 90%; height: 90%; object-fit: contain; mix-blend-mode: multiply; }
+    .suggestion-meta { min-width: 0; flex: 1; }
+    .suggestion-meta strong { display: block; font-size: 12px; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .suggestion-meta span { display: block; font-size: 10px; color: var(--brand); font-weight: 950; text-transform: uppercase; margin-top: 2px; }
+    .suggestion-price { font-size: 11px; font-weight: 950; color: #0f172a; white-space: nowrap; }
+
+    .cart-item { display: flex; gap: 12px; padding: 12px; border-radius: 18px; border: 1px solid var(--line); background: #fff; margin-bottom: 12px; box-shadow: 0 8px 20px rgba(15, 23, 42, 0.035); }
+    .cart-img { width: 70px; height: 70px; border-radius: 16px; background: #f8fafc; border: 1px solid #f1f5f9; overflow: hidden; display: grid; place-items: center; flex: 0 0 auto; }
+    .cart-img img { width: 90%; height: 90%; object-fit: contain; mix-blend-mode: multiply; }
+    .cart-info { min-width: 0; flex: 1; display: flex; flex-direction: column; }
+    .cart-info strong { font-size: 13px; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .cart-variant { margin-top: 5px; color: var(--brand); background: #fff7ed; border: 1px solid #fed7aa; border-radius: 999px; width: fit-content; padding: 3px 7px; font-size: 10px; font-weight: 900; }
+    .cart-bottom { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+    .cart-price { font-weight: 950; font-size: 14px; }
+    .qty-box { display: flex; align-items: center; gap: 2px; border: 1px solid var(--line); background: #f8fafc; border-radius: 12px; padding: 2px; }
+    .qty-box button { width: 26px; height: 26px; border: 0; background: #fff; border-radius: 9px; font-weight: 950; color: #475569; }
+    .qty-box span { min-width: 26px; text-align: center; font-size: 12px; font-weight: 950; }
+    .cart-foot { border-top: 1px solid var(--line); padding: 16px; background: #fff; box-shadow: 0 -12px 28px rgba(15, 23, 42, 0.04); }
+    .total-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 12px; }
+    .total-row span:first-child { color: var(--muted); font-size: 13px; font-weight: 800; }
+    .total-row span:last-child { color: var(--brand); font-size: 24px; font-weight: 950; letter-spacing: -0.04em; }
+    .empty-cart { text-align: center; padding: 60px 16px; color: var(--muted); }
+    .empty-cart .empty-icon { width: 72px; height: 72px; border-radius: 50%; background: #fff; border: 1px solid var(--line); display: grid; place-items: center; margin: 0 auto 16px; font-size: 28px; }
+    .remove-btn { width: 28px; height: 28px; border: 0; background: transparent; color: #94a3b8; border-radius: 10px; flex: 0 0 auto; }
+    .remove-btn:hover { background: #fee2e2; color: #dc2626; }
+
+    .toast { position: fixed; top: 16px; left: 50%; transform: translate(-50%, -130%); z-index: 200; background: rgba(15, 23, 42, 0.92); color: #fff; border-radius: 999px; padding: 10px 18px 10px 12px; box-shadow: 0 16px 40px rgba(15, 23, 42, 0.28); font-size: 13px; font-weight: 850; opacity: 0; pointer-events: none; transition: 0.28s cubic-bezier(0.16, 1, 0.3, 1); max-width: min(92vw, 520px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 10px;}
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    .toast-mark { width: 24px; height: 24px; border-radius: 50%; background: var(--brand); display: flex; align-items: center; justify-content: center; color: #fff; flex-shrink: 0; }
+    .floating-whatsapp { position: fixed; right: 18px; bottom: 22px; z-index: 45; display: none; align-items: center; gap: 10px; background: var(--success); color: #fff; border-radius: 999px; padding: 13px 18px; font-weight: 950; box-shadow: 0 16px 42px rgba(37, 211, 102, 0.32); transition: 0.22s ease; }
+    .floating-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 22px 52px rgba(37, 211, 102, 0.42); }
+
+    @media (min-width: 640px) {
+      .payment-options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .pay-option { padding: 14px 12px; }
+    }
+
+    @media (min-width: 760px) {
+      .desktop-only { display: inline-flex; }
+      .mobile-only { display: none; }
+      .nav-inner { height: 78px; }
+      .brand-title { display: block; font-size: 18px; }
+      .nav-links { display: flex; }
+      .topbar .icon-btn.mobile-only { display: none; }
+      .product-page { padding: 38px 0 56px; }
+      .product-shell { width: min(1240px, calc(100% - 32px)); margin: 0 auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 38px; border: 1px solid var(--line); border-radius: 34px; padding: 28px; box-shadow: 0 16px 48px rgba(15, 23, 42, 0.055); }
+      .gallery-panel { position: sticky; top: 104px; align-self: start; border-radius: 26px; overflow: hidden; }
+      .main-image-box { border: 1px solid var(--line); border-radius: 26px; }
+      .main-image-box img { padding: 34px; }
+      .thumb-row { padding: 14px 0 0; }
+      .thumb-btn { width: 82px; height: 82px; flex-basis: 82px; }
+      .details-panel { padding: 8px 0 0; }
+      .price-card { padding: 22px; }
+      .variant-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cta-dock { position: static; padding: 0; background: transparent; border: 0; box-shadow: none; margin-top: 22px; }
+      .btn-whatsapp { display: none; }
+      .related-section { padding: 58px 0 74px; }
+      .slide-controls { display: flex; }
+      .slider-wrap { width: min(1240px, calc(100% - 32px)); margin: 0 auto; }
+      .slider-scroll { padding-right: 0; }
+      .slider-track { gap: 20px; }
+      .related-card { width: 236px; border-radius: 26px; }
+      .related-body { padding: 16px; }
+      .related-name { font-size: 14px; min-height: 40px; }
+      .related-price { font-size: 17px; }
+      .footer { padding: 58px 0 34px; }
+      .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px; }
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
+      .floating-whatsapp { display: inline-flex; }
+    }
+
+    @media (min-width: 1060px) {
+      .nav-links { gap: 34px; }
+      .brand-title { font-size: 20px; }
+      .related-card { width: 258px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <div id="app"></div>
+
+  <script>
+    'use strict';
+
+    const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRgr3pzReDPhq8__VU-XESyF3DjNoa9j6K4EGOBqxUD7xuFPiLBiPmpf_kjknvsbAYCxTpTD9saTHKU/pub?output=csv';
+    const PLACEHOLDER_IMAGE = 'https://via.placeholder.com/700x700?text=French+Mobile';
+    const STORE_PHONE = '94707484242';
+
+    const state = {
+      loading: true,
+      error: '',
+      products: [],
+      product: null,
+      activeImage: '',
+      selectedVariantIndex: 0,
+      descriptionExpanded: false,
+      cart: safeReadCart(),
+      mobileOpen: false,
+      cartOpen: false,
+      menuSearch: '',
+      carouselTimer: null
+    };
+
+    const app = document.getElementById('app');
+    const toast = document.getElementById('toast');
+
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+    }
+
+    function safeUrl(value) {
+      const text = String(value || '').trim();
+      if (!text) return '';
+      if (/^(https?:)?\/\//i.test(text) || /^data:image\//i.test(text) || /^[\w./-]+\.(png|jpe?g|webp|gif|svg|mp4)$/i.test(text)) return text;
+      return '';
+    }
+
+    function icon(name, cls = '') {
+      const paths = {
+        bag: '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path>',
+        menu: '<path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path>',
+        close: '<path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>',
+        search: '<circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>',
+        left: '<path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path>',
+        right: '<path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>',
+        phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>',
+        mail: '<rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>',
+        map: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle>',
+        shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path>',
+        truck: '<path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11"></path><path d="M14 9h4l4 4v5c0 .6-.4 1-1 1h-2"></path><circle cx="7" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle>',
+        card: '<rect width="20" height="14" x="2" y="5" rx="2"></rect><path d="M2 10h20"></path>',
+        award: '<circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path><path d="m9.5 8 1.6 1.6L14.7 6"></path>',
+        headset: '<path d="M3 11a9 9 0 0 1 18 0"></path><path d="M21 11v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"></path><path d="M3 11v5a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z"></path><path d="M16 18.5c-.9 1-2.2 1.5-4 1.5"></path>',
+        lockCard: '<rect width="20" height="13" x="2" y="8" rx="2"></rect><path d="M7 8V6a5 5 0 0 1 10 0v2"></path><path d="M12 13v3"></path>',
+        checkCircle: '<circle cx="12" cy="12" r="10"></circle><path d="m8.5 12.5 2.3 2.3 4.9-5.2"></path>',
+        alertCircle: '<circle cx="12" cy="12" r="10"></circle><path d="M12 8v5"></path><path d="M12 16h.01"></path>',
+        cash: '<rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path>',
+        whatsapp: '<path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.463 3.488A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>'
+      };
+      return `<svg class="${cls}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || ''}</svg>`;
+    }
+
+    function safeReadCart() {
+      try {
+        const raw = localStorage.getItem('french_mobile_cart');
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (error) {
+        localStorage.removeItem('french_mobile_cart');
+        return [];
+      }
+    }
+
+    function saveCart() {
+      try { localStorage.setItem('french_mobile_cart', JSON.stringify(state.cart)); } catch (error) { console.warn('Cart save failed', error); }
+    }
+
+    function parseNum(value) {
+      if (value === null || value === undefined || value === '') return 0;
+      const parsed = parseFloat(String(value).replace(/[^0-9.-]+/g, ''));
+      return Number.isFinite(parsed) ? parsed : 0;
+    }
+
+    function formatPrice(value) {
+      const num = parseNum(value);
+      return num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function normalizeText(value) {
+      return String(value || '').trim().toLowerCase();
+    }
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let value = '';
+      let inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const char = text[i];
+        const next = text[i + 1];
+        if (char === '"' && inQuotes && next === '"') { value += '"'; i++; }
+        else if (char === '"') { inQuotes = !inQuotes; }
+        else if (char === ',' && !inQuotes) { row.push(value); value = ''; }
+        else if ((char === '\n' || char === '\r') && !inQuotes) {
+          if (char === '\r' && next === '\n') i++;
+          row.push(value);
+          if (row.join('').trim()) rows.push(row);
+          row = []; value = '';
+        } else { value += char; }
+      }
+      if (value !== '' || row.length) { row.push(value); if (row.join('').trim()) rows.push(row); }
+      if (rows.length < 2) return [];
+      const headers = rows[0].map(h => String(h || '').trim());
+      return rows.slice(1).map(line => {
+        const item = {};
+        headers.forEach((header, index) => { item[header] = String(line[index] || '').trim(); });
+        return item;
+      });
+    }
+
+    function getJsonPayload(raw) {
+      const key = Object.keys(raw).find(k => k.replace(/\s+/g, '').toLowerCase() === 'data(json)' || k.replace(/\s+/g, '').toLowerCase() === 'jsondata');
+      if (!key || !raw[key]) return {};
+      try {
+        const parsed = JSON.parse(raw[key]);
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch (error) { return {}; }
+    }
+
+    function normalizeProduct(raw) {
+      const extra = getJsonPayload(raw);
+      const merged = { ...raw, ...extra };
+      merged.Product_ID = String(merged.Product_ID || merged.id || merged.ID || '').trim();
+      merged.Product_Name = String(merged.Product_Name || merged.name || merged.title || 'Unnamed Product').trim();
+      merged.Brand = String(merged.Brand || merged.brand || '').trim();
+      merged.Product_Type = String(merged.Product_Type || merged.type || '').trim();
+      merged.Category = String(merged.Category || merged.category || '').trim();
+      merged.Condition = String(merged.Condition || merged.condition || '').trim();
+      merged.Status = String(merged.Status || merged.status || '').trim();
+      merged.Warranty = String(merged.Warranty || merged.warranty || '').trim();
+      merged.Description = String(merged.Description || merged.description || '').replace(/\s{5,}/g, '\n').trim();
+      merged.Price = merged.Price ?? merged.price ?? '';
+      merged.Discount_Price = merged.Discount_Price ?? merged.discountPrice ?? merged.discount_price ?? '';
+      merged.Koko_Amount = merged.Koko_Amount ?? merged.kokoAmount ?? '';
+      merged.Card_Amount = merged.Card_Amount ?? merged.cardAmount ?? '';
+
+      const variants = Array.isArray(merged.variants) ? merged.variants : [];
+      merged.variants = variants.filter(v => v && typeof v === 'object').map((v, index) => ({
+        id: String(v.id || index),
+        ram: String(v.ram || v.RAM || '').trim(),
+        rom: String(v.rom || v.ROM || v.storage || '').trim(),
+        color: String(v.color || v.Color || '').trim(),
+        price: v.price ?? v.Price ?? '',
+        discountPrice: v.discountPrice ?? v.Discount_Price ?? v.discount_price ?? '',
+        kokoAmount: v.kokoAmount ?? v.Koko_Amount ?? '',
+        cardAmount: v.cardAmount ?? v.Card_Amount ?? '',
+        stock: v.stock ?? v.Stock ?? '',
+        sku: String(v.sku || v.SKU || '').trim()
+      }));
+      return merged;
+    }
+
+    function getOptimizedImage(url) {
+      const source = String(url || '').trim();
+      if (!source) return '';
+      if (source.includes('drive.google.com')) {
+        let id = '';
+        const idMatch = source.match(/[?&]id=([^&]+)/);
+        const fileMatch = source.match(/\/file\/d\/([^/]+)/);
+        const openMatch = source.match(/open\?id=([^&]+)/);
+        if (idMatch) id = idMatch[1]; else if (fileMatch) id = fileMatch[1]; else if (openMatch) id = openMatch[1];
+        if (id) return `https://drive.google.com/thumbnail?id=${encodeURIComponent(id)}&sz=w1200`;
+      }
+      return source;
+    }
+
+    function getProductImages(product) {
+      if (!product) return [];
+      const images = [];
+      for (let i = 1; i <= 10; i++) {
+        const value = product[`Image_URL${i}`] || product[`image${i}`] || product[`image_url${i}`];
+        if (value && String(value).trim()) images.push(getOptimizedImage(value));
+      }
+      if (Array.isArray(product.images)) product.images.forEach(img => { if (img) images.push(getOptimizedImage(img)); });
+      return [...new Set(images.filter(Boolean))];
+    }
+
+    function getProductPricing(product, variantIndex = null) {
+      let basePrice = parseNum(product?.Price);
+      let originalPrice = basePrice;
+      let displayPrice = basePrice;
+      let kokoAmount = 0;
+      let cardAmount = 0;
+      let hasVariants = false;
+      let hasDiscount = false;
+      let discountPercent = 0;
+      let activeVariant = null;
+
+      if (Array.isArray(product?.variants) && product.variants.length > 0) {
+        hasVariants = true;
+        const selectedIndex = variantIndex === null ? state.selectedVariantIndex : variantIndex;
+        activeVariant = product.variants[Math.max(0, Math.min(selectedIndex, product.variants.length - 1))];
+        if (activeVariant) {
+          const rp = parseNum(activeVariant.price);
+          const dp = parseNum(activeVariant.discountPrice);
+          originalPrice = rp;
+          displayPrice = (dp > 0 && dp < rp) ? dp : rp;
+          hasDiscount = dp > 0 && dp < rp;
+          discountPercent = hasDiscount && rp > 0 ? Math.round(((rp - dp) / rp) * 100) : 0;
+          kokoAmount = parseNum(activeVariant.kokoAmount);
+          cardAmount = parseNum(activeVariant.cardAmount);
+        }
+      } else if (product) {
+        const dp = parseNum(product.Discount_Price);
+        if (dp > 0 && dp < basePrice) {
+          originalPrice = basePrice;
+          displayPrice = dp;
+          hasDiscount = true;
+          discountPercent = Math.round(((basePrice - dp) / basePrice) * 100);
+        }
+        kokoAmount = parseNum(product.Koko_Amount);
+        cardAmount = parseNum(product.Card_Amount);
+      }
+
+      // Advanced Fallback System: If JSON lacks pre-calculated fields, calculate intelligently on the fly.
+      if (displayPrice > 0) {
+        if (!kokoAmount) kokoAmount = (displayPrice / 0.89) / 3;
+        if (!cardAmount) cardAmount = displayPrice * 1.035;
+      }
+
+      return { originalPrice, displayPrice, hasDiscount, discountPercent, hasVariants, activeVariant, kokoAmount, cardAmount };
+    }
+
+    function primaryCategory(product) {
+      const type = String(product?.Product_Type || '').trim();
+      if (type) return type.toLowerCase() === 'accessory' ? 'Accessories' : type;
+      return String(product?.Category || '').trim() || 'Other';
+    }
+
+    function cartCount() { return state.cart.reduce((total, item) => total + (parseInt(item.qty, 10) || 0), 0); }
+    function cartTotal() { return state.cart.reduce((total, item) => total + (parseNum(item.cartPrice || item.Price) * (parseInt(item.qty, 10) || 0)), 0); }
+
+    function showToast(message) {
+      if (!message) return;
+      toast.innerHTML = `<span class="toast-mark">✓</span><span>${escapeHtml(message)}</span>`;
+      toast.classList.add('show');
+      window.clearTimeout(showToast.timer);
+      showToast.timer = window.setTimeout(() => toast.classList.remove('show'), 2800);
+    }
+
+    function renderLogo() { return `<span class="logo-wrap"><img src="logo.png" alt="FRENCH MOBILE" onerror="this.outerHTML='📱'"></span>`; }
+
+    function renderNavbar() {
+      return `
+        <header class="topbar">
+          <div class="container nav-inner">
+            <div class="brand-area">
+              <button class="icon-btn mobile-only" data-action="open-menu" aria-label="Open menu">${icon('menu')}</button>
+              <a class="brand-link" href="index.html" aria-label="FRENCH MOBILE home">
+                <span class="desktop-only" style="color:#64748b;font-size:20px;">${icon('left')}</span>
+                ${renderLogo()}
+                <span class="brand-title">FRENCH MOBILE</span>
+              </a>
+            </div>
+            <nav class="nav-links" aria-label="Main navigation">
+              <a class="nav-link" href="category.html?category=Mobile">Mobile Phones</a>
+              <a class="nav-link" href="category.html?category=IPad">IPads</a>
+              <a class="nav-link" href="category.html?category=Laptop">Laptops</a>
+              <a class="nav-link" href="category.html?category=Accessories">Accessories</a>
+              <a class="nav-link" href="about-us.html">About Us</a>
+            </nav>
+            <button class="icon-btn cart-btn" data-action="open-cart" aria-label="Open cart">
+              ${icon('bag')}
+              ${cartCount() > 0 ? `<span class="cart-count">${cartCount()}</span>` : ''}
+            </button>
+          </div>
+        </header>
+      `;
+    }
+
+    function renderSkeleton() {
+      return `
+        <main class="product-page" aria-label="Loading product details">
+          <section class="product-shell container" style="border-color: rgba(226, 232, 240, 0.4); box-shadow: none; margin-top: 38px;">
+            <div class="gallery-panel">
+              <div class="main-image-box skeleton-box" style="background-color: #f8fafc; border: none;"></div>
+              <div class="thumb-row" style="overflow: hidden;">
+                <div class="thumb-btn skeleton-box"></div>
+                <div class="thumb-btn skeleton-box"></div>
+                <div class="thumb-btn skeleton-box"></div>
+                <div class="thumb-btn skeleton-box"></div>
+                <div class="thumb-btn skeleton-box desktop-only"></div>
+              </div>
+            </div>
+
+            <div class="details-panel" style="padding-top: 0;">
+              <div class="skeleton-box skeleton-text" style="height: 14px; width: 50%; margin-bottom: 20px;"></div>
+              <div class="skeleton-box sk-badge" style="width: 120px;"></div>
+
+              <div class="skeleton-box sk-title" style="width: 90%;"></div>
+              <div class="skeleton-box sk-title" style="width: 65%; margin-bottom: 18px;"></div>
+
+              <div class="skeleton-box skeleton-text" style="height: 14px; width: 80%; margin-bottom: 24px;"></div>
+
+              <div class="price-card skeleton-box"></div>
+
+              <div class="variant-box">
+                <div class="skeleton-box skeleton-text" style="height: 14px; width: 140px; margin-bottom: 14px;"></div>
+                <div class="variant-grid">
+                  <div class="variant-btn skeleton-box"></div>
+                  <div class="variant-btn skeleton-box"></div>
+                  <div class="variant-btn skeleton-box"></div>
+                  <div class="variant-btn skeleton-box desktop-only"></div>
+                </div>
+              </div>
+
+              <div class="description-box skeleton-box"></div>
+
+              <div class="feature-grid" style="margin-top: 20px;">
+                <div class="feature-item skeleton-box"></div>
+                <div class="feature-item skeleton-box"></div>
+                <div class="feature-item skeleton-box"></div>
+                <div class="feature-item skeleton-box"></div>
+              </div>
+
+              <div class="cta-dock" style="background: transparent; border: none; box-shadow: none; padding-left: 0; padding-right: 0;">
+                <div class="btn skeleton-box" style="flex: 1 1 auto; height: 50px;"></div>
+                <div class="btn skeleton-box mobile-only" style="width: 54px; flex: 0 0 54px; height: 50px;"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="related-section" style="border-top-color: transparent; margin-top: 20px; background: transparent;">
+            <div class="container section-head">
+              <div style="flex: 1;">
+                <div class="skeleton-box skeleton-text" style="height: clamp(24px, 5vw, 34px); width: 280px; border-radius: 8px; margin-bottom: 12px;"></div>
+                <div class="skeleton-box skeleton-text" style="height: 14px; width: min(100%, 360px);"></div>
+              </div>
+              <div class="slide-controls desktop-only">
+                <div class="skeleton-box" style="width: 42px; height: 42px; border-radius: 999px;"></div>
+                <div class="skeleton-box" style="width: 42px; height: 42px; border-radius: 999px;"></div>
+              </div>
+            </div>
+            <div class="slider-wrap" style="overflow: hidden;">
+              <div class="slider-track" style="padding-left: 16px;">
+                <div class="related-card skeleton-box"></div>
+                <div class="related-card skeleton-box"></div>
+                <div class="related-card skeleton-box"></div>
+                <div class="related-card skeleton-box"></div>
+                <div class="related-card skeleton-box desktop-only"></div>
+              </div>
+            </div>
+          </section>
+        </main>
+      `;
+    }
+
+    function renderError(title, message, dev = '') {
+      return `
+        <main class="error-shell">
+          <section class="error-card">
+            <div class="error-icon">!</div>
+            <h1>${escapeHtml(title)}</h1>
+            <p>${escapeHtml(message)}</p>
+            <a class="btn btn-primary" style="display:inline-flex;flex:none;" href="index.html">Back to Shop</a>
+            ${dev ? `<pre class="dev-error">${escapeHtml(dev)}</pre>` : ''}
+          </section>
+        </main>
+      `;
+    }
+
+    function renderVariantOptions(product) {
+      if (!Array.isArray(product.variants) || product.variants.length === 0) return '';
+      return `
+        <section class="variant-box">
+          <h3 class="section-title">Choose Storage</h3>
+          <div class="variant-grid">
+            ${product.variants.map((variant, index) => {
+              const rp = parseNum(variant.price);
+              const dp = parseNum(variant.discountPrice);
+              const display = dp > 0 && dp < rp ? dp : rp;
+              const label = [variant.ram, variant.rom].filter(Boolean).join(' / ') || `Option ${index + 1}`;
+              return `
+                <button class="variant-btn ${index === state.selectedVariantIndex ? 'active' : ''}" data-action="select-variant" data-index="${index}">
+                  <strong>${escapeHtml(label)}</strong>
+                  ${variant.color ? `<span>${escapeHtml(variant.color)}</span>` : `<span>Available option</span>`}
+                  <div class="v-price">${dp > 0 && dp < rp ? `<span class="v-old">LKR ${formatPrice(rp)}</span>` : ''}LKR ${formatPrice(display)}</div>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderFeatureCards(product, pricing) {
+      const warranty = product.Warranty && product.Warranty !== '0' ? product.Warranty : 'Warranty details available';
+      const condition = product.Condition || 'Quality checked';
+      const outOfStock = isOutOfStock(product);
+      const status = outOfStock ? 'Currently sold out' : 'Available for inquiry';
+      return `
+        <div class="feature-grid" aria-label="Product service highlights">
+          <div class="feature-item feature-warranty">
+            <span class="feature-icon">${icon('award')}</span>
+            <div class="feature-copy"><strong>${escapeHtml(warranty)}</strong><span>Official warranty and service support</span></div>
+          </div>
+          <div class="feature-item feature-support">
+            <span class="feature-icon">${icon('headset')}</span>
+            <div class="feature-copy"><strong>Islandwide support</strong><span>Ask store team for delivery details</span></div>
+          </div>
+          <div class="feature-item feature-secure">
+            <span class="feature-icon">${icon('lockCard')}</span>
+            <div class="feature-copy"><strong>Secure checkout</strong><span>Review cart summary before confirming</span></div>
+          </div>
+          <div class="feature-item ${outOfStock ? 'feature-soldout' : 'feature-available'}">
+            <span class="feature-icon">${icon(outOfStock ? 'alertCircle' : 'checkCircle')}</span>
+            <div class="feature-copy"><strong>${escapeHtml(status)}</strong><span>${escapeHtml(condition)}</span></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function isOutOfStock(product) {
+      const status = normalizeText(product?.Status);
+      return status.includes('out') || status.includes('sold') || status.includes('unavailable');
+    }
+
+    function getWhatsAppUrl(product) {
+      const pricing = getProductPricing(product);
+      const variantInfo = pricing.activeVariant ? ` (${[pricing.activeVariant.ram, pricing.activeVariant.rom].filter(Boolean).join(' / ')})` : '';
+      const pageUrl = window.location.href;
+      const message = `Hi, I'm interested in this product:\n*${product.Product_Name}*${variantInfo}\nPrice: LKR ${formatPrice(pricing.displayPrice)}\n\nLink: ${pageUrl}`;
+      return `https://wa.me/${STORE_PHONE}?text=${encodeURIComponent(message)}`;
+    }
+
+    function renderProductDetails() {
+      const product = state.product;
+      if (!product) return renderError('Product Not Found', 'This product could not be found in your Google Sheet. Check Product_ID or open it from the product list again.');
+      
+      const images = getProductImages(product);
+      const active = state.activeImage || images[0] || PLACEHOLDER_IMAGE;
+      const pricing = getProductPricing(product);
+      const category = primaryCategory(product);
+      const hasOldPrice = pricing.originalPrice > pricing.displayPrice;
+      const hasDescription = product.Description && product.Description.trim();
+      const stockOut = isOutOfStock(product);
+      const whatsappUrl = getWhatsAppUrl(product);
+
+      const fullDescription = hasDescription ? product.Description : 'No description available for this product. Contact FRENCH MOBILE for more details, exact availability, warranty and final price confirmation.';
+      const words = fullDescription.split(/\s+/);
+      const isLongDesc = words.length > 120;
+      const displayDesc = (isLongDesc && !state.descriptionExpanded) ? words.slice(0, 120).join(' ') + '...' : fullDescription;
+
+      document.title = `${product.Product_Name} - FRENCH MOBILE`;
+
+      return `
+        <main class="product-page">
+          <section class="product-shell">
+            <div class="gallery-panel">
+              <div class="main-image-box">
+                <img src="${escapeHtml(active)}" alt="${escapeHtml(product.Product_Name)}" onerror="this.src='${PLACEHOLDER_IMAGE}'" referrerpolicy="no-referrer" />
+                ${pricing.hasDiscount ? `<span class="discount-badge">-${pricing.discountPercent}%</span>` : ''}
+                ${product.Condition && !['new','brand new'].includes(normalizeText(product.Condition)) ? `<span class="condition-badge">${escapeHtml(product.Condition)}</span>` : ''}
+                ${stockOut ? `<span class="status-badge">Sold Out</span>` : ''}
+              </div>
+              ${images.length > 1 ? `
+                <div class="thumb-row" aria-label="Product images">
+                  ${images.map((image, index) => `
+                    <button class="thumb-btn ${image === active ? 'active' : ''}" data-action="select-image" data-image="${escapeHtml(image)}" aria-label="View image ${index + 1}">
+                      <img src="${escapeHtml(image)}" alt="${escapeHtml(product.Product_Name)} image ${index + 1}" onerror="this.src='${PLACEHOLDER_IMAGE}'" referrerpolicy="no-referrer" />
+                    </button>
+                  `).join('')}
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="details-panel">
+              <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a><span>›</span><a href="category.html?category=${encodeURIComponent(category)}">${escapeHtml(category)}</a><span>›</span><span>${escapeHtml(product.Product_Name)}</span>
+              </nav>
+              <div class="brand-badge">${escapeHtml(product.Brand || 'French Mobile')}</div>
+              <h1 class="product-title">${escapeHtml(product.Product_Name)}</h1>
+              <p class="meta-line">
+                ${product.Model_Number ? `Model: ${escapeHtml(product.Model_Number)} · ` : ''}${product.Category ? `${escapeHtml(product.Category)} · ` : ''}${product.Condition ? escapeHtml(product.Condition) : 'Quality checked'}
+              </p>
+
+              <section class="price-card" aria-label="Product price">
+                <div class="price-label">${pricing.hasVariants ? 'Selected option price' : 'Price'}</div>
+                <div class="price-row">
+                  <span class="current-price">LKR ${formatPrice(pricing.displayPrice)}</span>
+                  ${hasOldPrice ? `<span class="old-price">LKR ${formatPrice(pricing.originalPrice)}</span>` : ''}
+                  ${pricing.hasDiscount ? `<span class="save-pill">Save ${pricing.discountPercent}% today</span>` : ''}
+                </div>
+              </section>
+
+              ${renderVariantOptions(product)}
+
+              <section class="description-box">
+                <h3 class="section-title">Description</h3>
+                <div class="desc-content">${escapeHtml(displayDesc)}</div>
+                ${isLongDesc ? `<button class="read-more-btn" data-action="toggle-desc">${state.descriptionExpanded ? 'See Less' : 'See More'}</button>` : ''}
+              </section>
+
+              ${pricing.displayPrice > 0 ? `
+                <section class="payment-options-section">
+                  <h3 class="section-title">Flexible Payment Options</h3>
+                  <div class="payment-options">
+                    <div class="pay-option">
+                      <div class="pay-logo-wrap" style="color:#0f172a; font-size:18px;">
+                        ${icon('cash')}
+                      </div>
+                      <div class="pay-details">
+                        <span class="pay-title">Cash / Bank Transfer</span>
+                        <span class="pay-amount">LKR ${formatPrice(pricing.displayPrice)}</span>
+                      </div>
+                    </div>
+                    <div class="pay-option">
+                      <div class="pay-logo-wrap">
+                        <img src="Koko Logo.png" alt="Koko" onerror="this.outerHTML='<span style=\\'font-weight:900;font-size:10px;color:#0f172a;\\'>Koko</span>'" style="height: 12px; object-fit: contain;" />
+                      </div>
+                      <div class="pay-details">
+                        <span class="pay-title">Pay in 3 (Koko)</span>
+                        <span class="pay-amount">LKR ${formatPrice(pricing.kokoAmount)} /mo</span>
+                      </div>
+                    </div>
+                    <div class="pay-option">
+                      <div class="pay-logo-wrap">
+                        <img src="Visa_Inc._logo_(2005–2014).svg" alt="Visa" onerror="this.outerHTML='<span style=\\'font-weight:900;font-size:10px;color:#0f172a;\\'>VISA</span>'" style="height: 14px; object-fit: contain;">
+                      </div>
+                      <div class="pay-details">
+                        <span class="pay-title">Visa Card</span>
+                        <span class="pay-amount">LKR ${formatPrice(pricing.cardAmount)}</span>
+                      </div>
+                    </div>
+                    <div class="pay-option">
+                      <div class="pay-logo-wrap">
+                        <img src="Mastercard-Logo.png" alt="Mastercard" onerror="this.outerHTML='<span style=\\'font-weight:900;font-size:10px;color:#0f172a;\\'>MC</span>'" style="height: 18px; object-fit: contain;">
+                      </div>
+                      <div class="pay-details">
+                        <span class="pay-title">Mastercard</span>
+                        <span class="pay-amount">LKR ${formatPrice(pricing.cardAmount)}</span>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              ` : ''}
+
+              ${renderFeatureCards(product, pricing)}
+
+              <div class="cta-dock">
+                <button class="btn btn-primary" data-action="add-cart" ${stockOut ? 'disabled' : ''}>${icon('bag')} ${stockOut ? 'Sold Out' : 'Add to Cart'}</button>
+                <a class="btn btn-whatsapp" href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">${icon('whatsapp')}</a>
+              </div>
+            </div>
+          </section>
+        </main>
+      `;
+    }
+
+    function relatedProducts() {
+      const current = state.product;
+      if (!current) return [];
+      const currentType = normalizeText(primaryCategory(current));
+      const currentBrand = normalizeText(current.Brand);
+      const currentCategory = normalizeText(current.Category);
+      return state.products
+        .filter(p => p.Product_ID !== current.Product_ID)
+        .map(p => {
+          let score = 0;
+          if (normalizeText(primaryCategory(p)) === currentType) score += 5;
+          if (normalizeText(p.Brand) === currentBrand && currentBrand) score += 4;
+          if (normalizeText(p.Category) === currentCategory && currentCategory) score += 3;
+          if (!isOutOfStock(p)) score += 1;
+          return { product: p, score };
+        })
+        .sort((a, b) => b.score - a.score || normalizeText(a.product.Product_Name).localeCompare(normalizeText(b.product.Product_Name)))
+        .slice(0, 12)
+        .map(x => x.product);
+    }
+
+    function renderRelatedCard(product) {
+      const pricing = getProductPricing(product, 0);
+      const image = getProductImages(product)[0] || PLACEHOLDER_IMAGE;
+      let kokoHtml = '';
+      if (pricing.kokoAmount > 0) {
+        kokoHtml = `<div style="display:flex; align-items:center; gap:6px; color:#64748b; font-size:10px; font-weight:750; margin-top:4px;"><img src="Koko Logo.png" alt="Koko" style="height:12px; width:auto; object-fit:contain;" loading="lazy"> LKR ${formatPrice(pricing.kokoAmount)} × 3</div>`;
+      }
+      return `
+        <article class="related-card" data-action="open-product" data-id="${escapeHtml(product.Product_ID)}">
+          <div class="related-img">
+            <img src="${escapeHtml(image)}" alt="${escapeHtml(product.Product_Name)}" onerror="this.src='${PLACEHOLDER_IMAGE}'" referrerpolicy="no-referrer" />
+            ${pricing.hasDiscount ? `<span class="discount-badge" style="top:10px;left:10px;font-size:9px;padding:5px 8px;">-${pricing.discountPercent}%</span>` : ''}
+          </div>
+          <div class="related-body">
+            <div class="related-brand">${escapeHtml(product.Brand || 'Brand')}</div>
+            <div class="related-name">${escapeHtml(product.Product_Name)}</div>
+            ${pricing.originalPrice > pricing.displayPrice ? `<div class="related-old">LKR ${formatPrice(pricing.originalPrice)}</div>` : ''}
+            <div class="related-price">LKR ${formatPrice(pricing.displayPrice)}</div>
+            ${kokoHtml}
+          </div>
+        </article>
+      `;
+    }
+
+    function renderRelatedSection() {
+      const related = relatedProducts();
+      if (!related.length) return '';
+      return `
+        <section class="related-section" aria-label="You may also like">
+          <div class="container section-head">
+            <div>
+              <h2>You May Also Like</h2>
+              <p>Similar products from FRENCH MOBILE. Swipe the slideshow to explore more.</p>
+            </div>
+            <div class="slide-controls">
+              <button class="icon-btn" data-action="slide-left" aria-label="Previous products">${icon('left')}</button>
+              <button class="icon-btn" data-action="slide-right" aria-label="Next products">${icon('right')}</button>
+            </div>
+          </div>
+          <div class="slider-wrap">
+            <div class="slider-scroll" id="relatedScroller">
+              <div class="slider-track">
+                ${related.map(renderRelatedCard).join('')}
+              </div>
+            </div>
+            <div class="slider-hint">Auto slideshow enabled · Drag or swipe to move</div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderFooter() {
+      return `
+        <footer class="footer">
+          <div class="container">
+            <div class="footer-grid">
+              <div>
+                <div class="footer-brand">${renderLogo()} <span>FRENCH MOBILE</span></div>
+                <p>Delivering premium smartphones, laptops, iPads and accessories with quality support and trusted service in Sri Lanka.</p>
+                <p>${icon('map')} 1/26 First floor, Liberty Plaza, Colombo 3<br>${icon('phone')} <a href="tel:0707484242">070 748 4242</a> | <a href="tel:0112271985">011 227 1985</a><br>${icon('mail')} <a href="mailto:frenchmobilelk@gmail.com">frenchmobilelk@gmail.com</a></p>
+                <div class="socials"><a href="https://www.facebook.com/Frenchmobileshop/" target="_blank" rel="noopener noreferrer">f</a><a href="https://www.instagram.com/french_mobile_lk/" target="_blank" rel="noopener noreferrer">◎</a><a href="https://www.tiktok.com/@french.mobile" target="_blank" rel="noopener noreferrer">♪</a></div>
+              </div>
+              <div>
+                <h3>Shop Categories</h3>
+                <ul class="footer-list">
+                  <li><a href="index.html">Home Page</a></li>
+                  <li><a href="category.html?category=Mobile">Mobile Phones</a></li>
+                  <li><a href="category.html?category=IPad">IPads</a></li>
+                  <li><a href="category.html?category=Laptop">Laptops</a></li>
+                  <li><a href="category.html?category=Accessories">Accessories</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3>Customer Service</h3>
+                <ul class="footer-list">
+                  <li><a href="terms.html">Terms & Conditions</a></li>
+                  <li><a href="about-us.html">About Us</a></li>
+                  <li><a href="https://wa.me/${STORE_PHONE}" target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+                  <li><a href="tel:0707484242">Call Store</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3>Secure Shopping</h3>
+                <p>Use the cart summary to confirm selected products. Contact FRENCH MOBILE for final availability and payment confirmation.</p>
+                <div style="display:flex;gap:8px;align-items:center;margin-top:12px;"><span class="icon-btn" style="box-shadow:none;">${icon('card')}</span><strong style="color:#0f172a;font-size:12px;">Trusted checkout</strong></div>
+              </div>
+            </div>
+            <div class="footer-bottom">
+              <span>&copy; ${new Date().getFullYear()} FRENCH MOBILE Shop. All rights reserved.</span>
+              <span>Website by <a href="https://www.hich.it.com" target="_blank" rel="noopener noreferrer">Hich Web</a></span>
+            </div>
+          </div>
+        </footer>
+      `;
+    }
+
+    function renderMobileDrawer() {
+      const q = normalizeText(state.menuSearch);
+      const suggestions = q ? state.products.filter(p => normalizeText(p.Product_Name).includes(q) || normalizeText(p.Brand).includes(q) || normalizeText(p.Category).includes(q)).slice(0, 7) : [];
+      return `
+        <aside class="mobile-drawer ${state.mobileOpen ? 'open' : ''}" aria-hidden="${!state.mobileOpen}">
+          <div class="drawer-backdrop" data-action="close-menu"></div>
+          <div class="drawer-panel">
+            <div class="drawer-head">
+              <a class="brand-link" href="index.html">${renderLogo()} <strong>FRENCH MOBILE</strong></a>
+              <button class="icon-btn" data-action="close-menu" aria-label="Close menu">${icon('close')}</button>
+            </div>
+            <div class="drawer-body">
+              <div class="menu-search"><input id="menuSearchInput" type="search" placeholder="Search products..." value="${escapeHtml(state.menuSearch)}" autocomplete="off" /></div>
+              ${q ? `
+                <div class="menu-section-title">Search Results</div>
+                ${suggestions.length ? suggestions.map(renderSuggestion).join('') : `<div class="menu-link">No products found</div>`}
+              ` : `
+                <div class="menu-section-title">Quick Links</div>
+                <a class="menu-link" href="index.html">Home <span>›</span></a>
+                <a class="menu-link" href="about-us.html">About Us <span>›</span></a>
+                <div class="menu-section-title">Contact</div>
+                <a class="menu-link" href="tel:0707484242">070 748 4242 <span>↗</span></a>
+                <a class="menu-link" href="https://wa.me/${STORE_PHONE}" target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a>
+              `}
+            </div>
+          </div>
+        </aside>
+      `;
+    }
+
+    function renderSuggestion(product) {
+      const pricing = getProductPricing(product, 0);
+      const img = getProductImages(product)[0] || PLACEHOLDER_IMAGE;
+      return `
+        <div class="suggestion-row" data-action="open-product" data-id="${escapeHtml(product.Product_ID)}">
+          <div class="suggestion-img"><img src="${escapeHtml(img)}" alt="" onerror="this.src='${PLACEHOLDER_IMAGE}'" referrerpolicy="no-referrer"></div>
+          <div class="suggestion-meta"><strong>${escapeHtml(product.Product_Name)}</strong><span>${escapeHtml(product.Brand || primaryCategory(product))}</span></div>
+          <div class="suggestion-price">LKR ${formatPrice(pricing.displayPrice)}</div>
+        </div>
+      `;
+    }
+
+    function getCategories() {
+      const set = new Set(['All', 'Mobile', 'IPad', 'Laptop', 'Accessories']);
+      state.products.forEach(product => {
+        const cat = primaryCategory(product);
+        if (cat) set.add(cat);
+      });
+      return Array.from(set);
+    }
+
+    function renderCartDrawer() {
+      const total = cartTotal();
+      return `
+        <aside class="cart-drawer ${state.cartOpen ? 'open' : ''}" aria-hidden="${!state.cartOpen}">
+          <div class="drawer-backdrop" data-action="close-cart"></div>
+          <div class="drawer-panel">
+            <div class="drawer-head">
+              <strong>${icon('bag')} Your Cart (${cartCount()})</strong>
+              <button class="icon-btn" data-action="close-cart" aria-label="Close cart">${icon('close')}</button>
+            </div>
+            <div class="drawer-body">
+              ${state.cart.length ? state.cart.map(renderCartItem).join('') : `<div class="empty-cart"><div class="empty-icon">${icon('bag')}</div><h3>Your cart is empty</h3><p>Add products to prepare your summary.</p></div>`}
+            </div>
+            ${state.cart.length ? `
+              <div class="cart-foot">
+                <div class="total-row"><span>Grand Total</span><span>LKR ${formatPrice(total)}</span></div>
+                <button class="btn btn-primary" style="width:100%;" data-action="checkout">${icon('bag')} Proceed to Summary</button>
+              </div>
+            ` : ''}
+          </div>
+        </aside>
+      `;
+    }
+
+    function renderCartItem(item) {
+      const image = getProductImages(item)[0] || PLACEHOLDER_IMAGE;
+      const price = parseNum(item.cartPrice || item.Price);
+      const qty = parseInt(item.qty, 10) || 1;
+      const id = item.cartItemId || item.Product_ID;
+      const variant = item.selectedVariant ? [item.selectedVariant.ram, item.selectedVariant.rom].filter(Boolean).join(' / ') : '';
+      return `
+        <div class="cart-item">
+          <div class="cart-img"><img src="${escapeHtml(image)}" alt="" onerror="this.src='${PLACEHOLDER_IMAGE}'" referrerpolicy="no-referrer"></div>
+          <div class="cart-info">
+            <strong>${escapeHtml(item.Product_Name)}</strong>
+            ${variant ? `<span class="cart-variant">${escapeHtml(variant)}</span>` : ''}
+            <div class="cart-bottom">
+              <span class="cart-price">LKR ${formatPrice(price * qty)}</span>
+              <span class="qty-box"><button data-action="qty-minus" data-id="${escapeHtml(id)}">−</button><span>${qty}</span><button data-action="qty-plus" data-id="${escapeHtml(id)}">+</button></span>
+            </div>
+          </div>
+          <button class="remove-btn" data-action="remove-cart" data-id="${escapeHtml(id)}" aria-label="Remove item">×</button>
+        </div>
+      `;
+    }
+
+    function renderFloatingWhatsApp() {
+      if (!state.product) return '';
+      return `<a class="floating-whatsapp" href="${getWhatsAppUrl(state.product)}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} Chat with us</a>`;
+    }
+
+    function render() {
+      try {
+        const main = state.loading
+          ? renderSkeleton()
+          : state.error
+            ? renderError('Product Page Error', 'The page could not load the product data. The error is shown below so it will not become a blank white screen.', state.error)
+            : renderProductDetails();
+
+        app.innerHTML = `
+          ${renderNavbar()}
+          ${main}
+          ${!state.loading && !state.error ? renderRelatedSection() : ''}
+          ${renderFooter()}
+          ${renderMobileDrawer()}
+          ${renderCartDrawer()}
+          ${renderFloatingWhatsApp()}
+        `;
+        setupAfterRender();
+      } catch (error) {
+        app.innerHTML = `${renderNavbar()}${renderError('Runtime Error', 'The page stopped a JavaScript crash and displayed this safe error instead of a blank screen.', error.stack || error.message)}${renderFooter()}`;
+      }
+    }
+
+    function setupAfterRender() {
+      window.clearInterval(state.carouselTimer);
+      const scroller = document.getElementById('relatedScroller');
+      if (scroller) {
+        state.carouselTimer = window.setInterval(() => slideRelated(1), 5200);
+      }
+      const menuSearch = document.getElementById('menuSearchInput');
+      if (menuSearch && state.mobileOpen && document.activeElement !== menuSearch) {
+        const length = menuSearch.value.length;
+        menuSearch.focus();
+        try { menuSearch.setSelectionRange(length, length); } catch (error) {}
+      }
+    }
+
+    function slideRelated(direction) {
+      const scroller = document.getElementById('relatedScroller');
+      if (!scroller) return;
+      const amount = Math.max(240, Math.floor(scroller.clientWidth * 0.86));
+      const atEnd = scroller.scrollLeft + scroller.clientWidth >= scroller.scrollWidth - 12;
+      const atStart = scroller.scrollLeft <= 4;
+      if (direction > 0 && atEnd) scroller.scrollTo({ left: 0, behavior: 'smooth' });
+      else if (direction < 0 && atStart) scroller.scrollTo({ left: scroller.scrollWidth, behavior: 'smooth' });
+      else scroller.scrollBy({ left: amount * direction, behavior: 'smooth' });
+    }
+
+    function openProductById(id) {
+      const found = state.products.find(p => p.Product_ID === id);
+      if (!found) return;
+      window.location.href = `product-details.html?id=${encodeURIComponent(found.Product_ID)}&name=${encodeURIComponent(found.Product_Name)}&brand=${encodeURIComponent(found.Brand || '')}`;
+    }
+
+    function addCurrentToCart() {
+      const product = state.product;
+      if (!product || isOutOfStock(product)) return;
+      const pricing = getProductPricing(product);
+      const variant = pricing.activeVariant || null;
+      const variantKey = variant ? [variant.ram, variant.rom, variant.color, variant.sku].filter(Boolean).join('-') : '';
+      const cartItemId = variantKey ? `${product.Product_ID}-${variantKey}` : product.Product_ID;
+      const cartItem = { ...product, selectedVariant: variant, cartItemId, cartPrice: pricing.displayPrice };
+      const existing = state.cart.find(item => (item.cartItemId || item.Product_ID) === cartItemId);
+      if (existing) existing.qty = (parseInt(existing.qty, 10) || 1) + 1;
+      else state.cart.push({ ...cartItem, qty: 1 });
+      saveCart();
+      state.cartOpen = true;
+      showToast('Added to cart');
+      render();
+    }
+
+    function updateCartQty(id, delta) {
+      const item = state.cart.find(x => (x.cartItemId || x.Product_ID) === id);
+      if (!item) return;
+      item.qty = (parseInt(item.qty, 10) || 1) + delta;
+      if (item.qty < 1) state.cart = state.cart.filter(x => (x.cartItemId || x.Product_ID) !== id);
+      saveCart();
+      render();
+    }
+
+    function removeCartItem(id) {
+      state.cart = state.cart.filter(x => (x.cartItemId || x.Product_ID) !== id);
+      saveCart();
+      showToast('Removed from cart');
+      render();
+    }
+
+    function checkout() {
+      const total = cartTotal();
+      try { localStorage.setItem('french_mobile_checkout', JSON.stringify({ cart: state.cart, total })); } catch (error) { console.warn('Checkout save failed', error); }
+      window.location.href = 'cart.html';
+    }
+
+    document.addEventListener('click', function(event) {
+      const target = event.target.closest('[data-action]');
+      if (!target) return;
+      const action = target.dataset.action;
+
+      if (action === 'open-menu') { state.mobileOpen = true; render(); }
+      if (action === 'close-menu') { state.mobileOpen = false; state.menuSearch = ''; render(); }
+      if (action === 'open-cart') { state.cartOpen = true; render(); }
+      if (action === 'close-cart') { state.cartOpen = false; render(); }
+      if (action === 'select-image') { state.activeImage = target.dataset.image || state.activeImage; render(); }
+      if (action === 'select-variant') { state.selectedVariantIndex = parseInt(target.dataset.index, 10) || 0; render(); }
+      if (action === 'toggle-desc') { state.descriptionExpanded = !state.descriptionExpanded; render(); }
+      if (action === 'add-cart') addCurrentToCart();
+      if (action === 'open-product') openProductById(target.dataset.id || '');
+      if (action === 'slide-left') slideRelated(-1);
+      if (action === 'slide-right') slideRelated(1);
+      if (action === 'qty-minus') updateCartQty(target.dataset.id || '', -1);
+      if (action === 'qty-plus') updateCartQty(target.dataset.id || '', 1);
+      if (action === 'remove-cart') removeCartItem(target.dataset.id || '');
+      if (action === 'checkout') checkout();
+    });
+
+    document.addEventListener('input', function(event) {
+      if (event.target && event.target.id === 'menuSearchInput') {
+        state.menuSearch = event.target.value;
+        render();
+      }
+    });
+
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape') {
+        if (state.mobileOpen || state.cartOpen) {
+          state.mobileOpen = false;
+          state.cartOpen = false;
+          state.menuSearch = '';
+          render();
+        }
+      }
+    });
+
+    async function loadProducts() {
+      try {
+        render();
+        const response = await fetch(`${CSV_URL}&cacheBust=${Date.now()}`, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`Google Sheet CSV failed: HTTP ${response.status}`);
+        const text = await response.text();
+        const rawRows = parseCSV(text);
+        const products = rawRows.map(normalizeProduct).filter(p => p.Product_ID || p.Product_Name);
+        state.products = products;
+
+        const params = new URLSearchParams(window.location.search);
+        const id = params.get('id');
+        const name = normalizeText(params.get('name'));
+        const brand = normalizeText(params.get('brand'));
+
+        let found = null;
+        if (id) found = products.find(p => p.Product_ID === id);
+        if (!found && name) found = products.find(p => normalizeText(p.Product_Name) === name && (!brand || normalizeText(p.Brand) === brand));
+        if (!found && name) found = products.find(p => normalizeText(p.Product_Name).includes(name) || name.includes(normalizeText(p.Product_Name)));
+
+        state.product = found || null;
+        if (state.product && Array.isArray(state.product.variants) && state.product.variants.length) {
+          state.product.variants.sort((a, b) => {
+            const aPrice = parseNum(a.discountPrice) || parseNum(a.price);
+            const bPrice = parseNum(b.discountPrice) || parseNum(b.price);
+            return aPrice - bPrice;
+          });
+        }
+        state.activeImage = state.product ? (getProductImages(state.product)[0] || PLACEHOLDER_IMAGE) : '';
+        state.selectedVariantIndex = 0;
+        state.loading = false;
+        state.error = '';
+        render();
+      } catch (error) {
+        console.error(error);
+        state.loading = false;
+        state.error = error.stack || error.message || String(error);
+        render();
+      }
+    }
+
+    window.addEventListener('error', function(event) {
+      console.error('Global error:', event.error || event.message);
+      if (!state.loading) {
+        state.error = (event.error && event.error.stack) || event.message || 'Unknown browser error';
+        render();
+      }
+    });
+
+    window.addEventListener('unhandledrejection', function(event) {
+      console.error('Unhandled promise:', event.reason);
+      if (!state.loading) {
+        state.error = (event.reason && event.reason.stack) || String(event.reason || 'Unhandled promise rejection');
+        render();
+      }
+    });
+
+    loadProducts();
+  </script>
+</body>
+</html>
