@@ -1,0 +1,23 @@
+{
+  "name": "french-mobile-storefront",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run data:sync && vite --host 0.0.0.0",
+    "data:sync": "node scripts/sync-products.mjs",
+    "build": "npm run data:sync && node scripts/verify-images.mjs && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "papaparse": "^5.5.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "sharp": "^0.35.6",
+    "vite": "^6.0.0"
+  }
+}

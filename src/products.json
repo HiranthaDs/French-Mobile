@@ -1,0 +1,2143 @@
+[
+  {
+    "id": "PRD001",
+    "slug": "iphone-17-pro-max-prd001",
+    "name": "iPhone 17 Pro Max",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "1 Year Apple Warranty",
+    "status": "In Stock",
+    "description": "The Apple iPhone 17 Pro Max is Apple’s most advanced flagship smartphone, designed for users who demand premium performance, professional-grade photography, and all-day battery life. Built with cutting-edge hardware and powered by the latest iOS experience, the iPhone 17 Pro Max delivers a powerful combination of speed, intelligence, and elegant design. Overview The iPhone 17 Pro Max features a refined premium design with a large immersive display, next-generation A19 Pro chipset, upgraded AI-powered features, and one of the most advanced camera systems ever introduced on an iPhone. It is built for creators, professionals, gamers, and everyday users who want maximum performance and reliability. Key Highlights 6.9-inch Super Retina XDR OLED display ProMotion 120Hz adaptive refresh rate Apple A19 Pro chipset Advanced triple 48MP camera system Up to 8x optical zoom (rumored/expected) Improved low-light photography 8K video recording support Larger battery with extended battery life USB-C connectivity Wi-Fi 7 and enhanced 5G support Premium titanium/aluminum hybrid body iOS 26 with Apple Intelligence features Design & Build Quality The iPhone 17 Pro Max introduces a more refined and modern design language with slimmer bezels, a stronger frame, and an upgraded rear camera layout. Apple is expected to use a premium aluminum and glass construction with enhanced durability and a lighter feel. Some reports also suggest a redesigned rectangular camera module and new color options such as Sky Blue and Titanium finishes. Build Materials Aerospace-grade metal frame Ceramic Shield front protection Matte textured glass back Water and dust resistant (IP68) Display The device features a stunning 6.9-inch Super Retina XDR OLED display with exceptional brightness, deep blacks, and vibrant colors. Apple’s ProMotion technology dynamically adjusts the refresh rate up to 120Hz for ultra-smooth scrolling, gaming, and animations. Display Features LTPO OLED technology Always-On Display HDR10 and Dolby Vision support Ultra-thin bezels Dynamic Island interface Improved outdoor brightness Performance Powered by the new Apple A19 Pro processor, the iPhone 17 Pro Max delivers industry-leading speed and efficiency. Built using an advanced 3nm architecture, the chipset is optimized for gaming, AI processing, multitasking, and professional workflows. Reports also suggest upgraded thermal management with vapor chamber cooling for better sustained performance.",
+    "images": [
+      "/product-images/65d79c4b52f8a099311eaa83.webp",
+      "/product-images/af639d3ccabe10336b26731d.webp",
+      "/product-images/57cc9e15275af7122622b654.webp",
+      "/product-images/a4a2ce0905d60649fea1f628.webp"
+    ],
+    "price": 463000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "256GB",
+        "price": 463000,
+        "originalPrice": 0,
+        "kokoAmount": 173408.2397003745,
+        "cardAmount": 479204.99999999994
+      },
+      {
+        "label": "512GB",
+        "price": 541000,
+        "originalPrice": 0,
+        "kokoAmount": 202621.72284644193,
+        "cardAmount": 559935
+      },
+      {
+        "label": "1TB",
+        "price": 618000,
+        "originalPrice": 0,
+        "kokoAmount": 231460.67415730338,
+        "cardAmount": 639630
+      }
+    ]
+  },
+  {
+    "id": "PRD002",
+    "slug": "iphone-15-pro-prd002",
+    "name": "iPhone 15 Pro",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "Apple iPhone 15 Pro 256GB The dimension of the device is 146.7 mm x 71.5 mm x 7.4 mm and it weighs 164 grams. The display size is 6.1 inches Super Retina XDR OLED that provides a resolution of 1170 x 2532 Pixels. The sensors include Accelerometer, Gyro, Proximity, Compass, and Barometer. It is available in various colors including Silver, Graphite, Gold, and Pacific Blue. Apple iPhone 15 Pro is powered by Apple A17 Bionic processor. The smartphone features quad-camera: 12 MP + 12 MP + 12 MP + TOF with Dual-LED dual-tone flash. On the front, there is a single camera: 12 MP (wide). It also comes with Bluetooth 5.2, A-GPS, GLONASS, and NFC. It is fueled with Li-ion 4300 mAh battery. Categories: Apple, Mobile Phones Tags: 15, 256GB, Apple, Apple iPhone 15 Pro 256GB, iPhone, Pro APPLE IPHONE 15 PRO 256GB The dimension of the device is 146.7 mm x 71.5 mm x 7.4 mm and it weighs 164 grams. The display size is 6.1 inches Super Retina XDR OLED that provides a resolution of 1170 x 2532 Pixels. The sensors include Accelerometer, Gyro, Proximity, Compass, and Barometer. It is available in various colors including Silver, Graphite, Gold, and Pacific Blue. Apple iPhone 15 Pro is powered by Apple A17 Bionic processor. The smartphone features quad-camera: 12 MP + 12 MP + 12 MP + TOF with Dual-LED dual-tone flash. On the front, there is a single camera: 12 MP (wide). It also comes with Bluetooth 5.2, A-GPS, GLONASS, and NFC. It is fueled with Li-ion 4300 mAh battery. Categories: Apple, Mobile Phones Tags: 15, 256GB, Apple, Apple iPhone 15 Pro 256GB, iPhone, Pro",
+    "images": [
+      "/product-images/c0c9130c80d0f0d6743557f3.webp",
+      "/product-images/760013bd9c56f2d6ab58996e.webp",
+      "/product-images/c39a48ccdcce2d8f2aacb229.webp",
+      "/product-images/0c8ce02bbbaaab44236253aa.webp"
+    ],
+    "price": 236000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 236000,
+        "originalPrice": 0,
+        "kokoAmount": 88389.51310861424,
+        "cardAmount": 244259.99999999997
+      },
+      {
+        "label": "256GB",
+        "price": 241000,
+        "originalPrice": 0,
+        "kokoAmount": 90262.1722846442,
+        "cardAmount": 249434.99999999997
+      },
+      {
+        "label": "512GB",
+        "price": 249000,
+        "originalPrice": 0,
+        "kokoAmount": 93258.42696629213,
+        "cardAmount": 257714.99999999997
+      }
+    ]
+  },
+  {
+    "id": "PRD004",
+    "slug": "iphone-14-pro-max-prd004",
+    "name": "iPhone 14 Pro Max",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "iPhone 14 Pro Max - A16 Bionic chip with Dynamic Island",
+    "images": [
+      "/product-images/4fab5542e50a96317e41032c.webp",
+      "/product-images/7529a90bf218542436bb5392.webp",
+      "/product-images/861110e6117872e45ab23656.webp",
+      "/product-images/e051f1438b23119a0c0807da.webp"
+    ],
+    "price": 178000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 178000,
+        "originalPrice": 0,
+        "kokoAmount": 66666.66666666667,
+        "cardAmount": 184230
+      }
+    ]
+  },
+  {
+    "id": "PRD008",
+    "slug": "samsung-galaxy-z-fold-5-prd008",
+    "name": "Samsung Galaxy Z Fold 5",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "1 Year Samsung Warranty",
+    "status": "In Stock",
+    "description": "Galaxy Z Fold 5 - Foldable tablet experience",
+    "images": [
+      "/product-images/a74cf2e27f476bf9ced2be26.webp",
+      "/product-images/458166e4aff57dd61e9b6e3b.webp",
+      "/product-images/2792caebd4c0df72964e2223.webp"
+    ],
+    "price": 529999,
+    "originalPrice": 550000,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 529999,
+        "originalPrice": 550000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "12GB / 512GB",
+        "price": 589999,
+        "originalPrice": 610000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "12GB / 1TB",
+        "price": 679999,
+        "originalPrice": 700000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "PRD009",
+    "slug": "samsung-galaxy-z-flip-5-prd009",
+    "name": "Samsung Galaxy Z Flip 5",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "1 Year Samsung Warranty",
+    "status": "In Stock",
+    "description": "Galaxy Z Flip 5 - Compact foldable with large cover screen",
+    "images": [
+      "/product-images/458166e4aff57dd61e9b6e3b.webp",
+      "/product-images/e32ba3115900fe0fbec6edae.webp"
+    ],
+    "price": 369999,
+    "originalPrice": 380000,
+    "variants": [
+      {
+        "label": "8GB / 256GB",
+        "price": 369999,
+        "originalPrice": 380000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "8GB / 512GB",
+        "price": 419999,
+        "originalPrice": 430000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "PRD010",
+    "slug": "google-pixel-8-pro-prd010",
+    "name": "Google Pixel 8 Pro",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Brand New",
+    "warranty": "1 Year Google Warranty",
+    "status": "In Stock",
+    "description": "Pixel 8 Pro - Best camera phone with Gemini AI",
+    "images": [
+      "/product-images/21f87b46d88d8beb72aa8c0e.webp",
+      "/product-images/476ab44b61c6f5979c3c469f.webp"
+    ],
+    "price": 279999,
+    "originalPrice": 179000,
+    "variants": [
+      {
+        "label": "12GB / 128GB",
+        "price": 279999,
+        "originalPrice": 179000,
+        "kokoAmount": 104868.53932584269,
+        "cardAmount": 289798.96499999997
+      },
+      {
+        "label": "12GB / 256GB",
+        "price": 319999,
+        "originalPrice": 187000,
+        "kokoAmount": 119849.8127340824,
+        "cardAmount": 331198.96499999997
+      },
+      {
+        "label": "12GB / 512GB",
+        "price": 379999,
+        "originalPrice": 218000,
+        "kokoAmount": 142321.72284644193,
+        "cardAmount": 393298.96499999997
+      }
+    ]
+  },
+  {
+    "id": "PRD015",
+    "slug": "oneplus-12-prd015",
+    "name": "OnePlus 12",
+    "type": "Mobile",
+    "brand": "OnePlus",
+    "condition": "New",
+    "warranty": "1 Year OnePlus Warranty",
+    "status": "In Stock",
+    "description": "OnePlus 12 - Hasselblad camera and fast charging",
+    "images": [
+      "/product-images/3667ebe3562b65e5e5e8c00b.webp",
+      "/product-images/88f248302810eb0ed8e4c3e6.webp",
+      "/product-images/36785829138ebe653b3d1ced.webp",
+      "/product-images/8905b13b0d4a90a1e7756159.webp"
+    ],
+    "price": 199999,
+    "originalPrice": 210000,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 199999,
+        "originalPrice": 210000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "16GB / 512GB",
+        "price": 239999,
+        "originalPrice": 250000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "24GB / 1TB",
+        "price": 309999,
+        "originalPrice": 320000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "PRD018",
+    "slug": "iphone-13-pro-max-prd018",
+    "name": "iPhone 13 Pro Max",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "iPhone 13 Pro Max - Pre-Owned premium condition",
+    "images": [
+      "/product-images/46b4e213ef656b677a372575.webp",
+      "/product-images/f8e96bfc0dda5ba64bcd41f6.webp",
+      "/product-images/0080bc0c67d0818944cdfccc.webp",
+      "/product-images/642d0c79e70cf0e05eacb699.webp"
+    ],
+    "price": 165000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "256GB",
+        "price": 165000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "PRD021",
+    "slug": "apple-airpods-pro-2-prd021",
+    "name": "Apple AirPods Pro 2",
+    "type": "Accessories",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "1 Year Apple Warranty",
+    "status": "In Stock",
+    "description": "AirPods Pro 2 - Active Noise Cancellation and Transparency mode",
+    "images": [
+      "/product-images/d7f9119a05a7bfa82b50839e.webp",
+      "/product-images/8a4b90496e8a3d8435ebd3e5.webp",
+      "/product-images/a60d851f02b04ef2a7597787.webp",
+      "/product-images/a725d21d5c64b7ebb8b8c557.webp"
+    ],
+    "price": 73900,
+    "originalPrice": 0,
+    "variants": []
+  },
+  {
+    "id": "PRD022",
+    "slug": "samsung-galaxy-buds-2-pro-prd022",
+    "name": "Samsung Galaxy Buds 2 Pro",
+    "type": "Accessory",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Galaxy Buds 2 Pro - 24-bit Hi-Fi sound with ANC",
+    "images": [
+      "/product-images/799b1ae04f997d72e655428e.webp",
+      "/product-images/4536cd9c27af1828bebff1f4.webp",
+      "/product-images/57f042c70560b9b0e3946c59.webp"
+    ],
+    "price": 61999,
+    "originalPrice": 65000,
+    "variants": []
+  },
+  {
+    "id": "PRD023",
+    "slug": "xiaomi-buds-4-pro-prd023",
+    "name": "Xiaomi Buds 4 Pro",
+    "type": "Accessory",
+    "brand": "Xiaomi",
+    "condition": "New",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "Xiaomi Buds 4 Pro - Hi-Res audio with spatial sound",
+    "images": [
+      "/product-images/aacda736beca62b11faf06ee.webp",
+      "/product-images/68e9f261722c6376a6e5a392.webp"
+    ],
+    "price": 42999,
+    "originalPrice": 45000,
+    "variants": []
+  },
+  {
+    "id": "PRD024",
+    "slug": "apple-watch-series-9-prd024",
+    "name": "Apple Watch Series 9",
+    "type": "Smartwatch",
+    "brand": "Apple",
+    "condition": "New",
+    "warranty": "1 Year Apple Warranty",
+    "status": "In Stock",
+    "description": "Apple Watch Series 9 - S9 chip with double tap gesture",
+    "images": [
+      "/product-images/89b19732090645a9c031dad0.webp",
+      "/product-images/dc8e3bc31df91bb7538bf573.webp",
+      "/product-images/67225add9932972551013b27.webp",
+      "/product-images/d9e6e4edafca9c1323aca50f.webp"
+    ],
+    "price": 114999,
+    "originalPrice": 120000,
+    "variants": []
+  },
+  {
+    "id": "PRD025",
+    "slug": "samsung-galaxy-watch-6-classic-prd025",
+    "name": "Samsung Galaxy Watch 6 Classic",
+    "type": "Smartwatch",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Galaxy Watch 7 44mm - Rotating bezel with advanced health tracking",
+    "images": [
+      "/product-images/44238409581fac9383c33399.webp",
+      "/product-images/12b4b500abe783f02b9c01be.webp",
+      "/product-images/8eb7f504edf150cf4e2ea6b8.webp"
+    ],
+    "price": 89999,
+    "originalPrice": 95000,
+    "variants": []
+  },
+  {
+    "id": "PRD026",
+    "slug": "apple-20w-usb-c-charger-prd026",
+    "name": "Apple 20W USB-C Charger",
+    "type": "Accessories",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "3 Months Warranty",
+    "status": "In Stock",
+    "description": "Original Apple 20W fast charger for iPhone and iPad",
+    "images": [
+      "/product-images/38f7f31e740692a50b4d9440.webp",
+      "/product-images/30fcbebd6626a7f911d9a9a9.webp"
+    ],
+    "price": 10000,
+    "originalPrice": 15000,
+    "variants": []
+  },
+  {
+    "id": "PRD027",
+    "slug": "samsung-25w-super-fast-charger-prd027",
+    "name": "Samsung 25W Super Fast Charger",
+    "type": "Accessory",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "3 Months Warranty",
+    "status": "In Stock",
+    "description": "Samsung original 25W PD super fast charging adapter",
+    "images": [
+      "/product-images/744373d7640dbc07845eed6a.webp",
+      "/product-images/aa76ffc50af36557342819c6.webp"
+    ],
+    "price": 7499,
+    "originalPrice": 8000,
+    "variants": []
+  },
+  {
+    "id": "PRD028",
+    "slug": "anker-power-bank-20000mah-prd028",
+    "name": "Anker Power Bank 20000mAh",
+    "type": "Accessory",
+    "brand": "Anker",
+    "condition": "New",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "Anker Power Bank - High capacity with PowerIQ fast charging",
+    "images": [
+      "/product-images/63848d695b76d0c920fdcd48.webp",
+      "/product-images/a90ba6f7c8714f4687585336.webp",
+      "/product-images/ff2c0382abb5de32808aaf63.webp"
+    ],
+    "price": 16999,
+    "originalPrice": 18000,
+    "variants": []
+  },
+  {
+    "id": "PRD029",
+    "slug": "apple-usb-c-to-usb-c-cable-1m-prd029",
+    "name": "Apple USB-C to USB-C Cable 1m",
+    "type": "Accessory",
+    "brand": "Apple",
+    "condition": "New",
+    "warranty": "3 Months Warranty",
+    "status": "In Stock",
+    "description": "Original Apple USB-C to USB-C braided charging cable",
+    "images": [
+      "/product-images/fa69a0a97f1cb635fcac910b.webp",
+      "/product-images/c69f426d64c8e02d7505a3ef.webp"
+    ],
+    "price": 7499,
+    "originalPrice": 8000,
+    "variants": []
+  },
+  {
+    "id": "PRD030",
+    "slug": "samsung-usb-c-to-usb-c-cable-1m-prd030",
+    "name": "Samsung USB-C to USB-C Cable 1m",
+    "type": "Accessory",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "3 Months Warranty",
+    "status": "In Stock",
+    "description": "Original Samsung USB-C to USB-C 5A fast charging cable",
+    "images": [
+      "/product-images/d5e88bc9ccb741078994f1cf.webp",
+      "/product-images/3715fef89701d3eb8cc6bb13.webp"
+    ],
+    "price": 4499,
+    "originalPrice": 5000,
+    "variants": []
+  },
+  {
+    "id": "PRD031",
+    "slug": "spigen-iphone-15-pro-case-prd031",
+    "name": "Spigen iPhone 15 Pro Case",
+    "type": "Accessory",
+    "brand": "Spigen",
+    "condition": "New",
+    "warranty": "1 Month",
+    "status": "In Stock",
+    "description": "Spigen Ultra Hybrid clear case with drop protection",
+    "images": [
+      "/product-images/16c14132cf49c7a8d7bcf318.webp"
+    ],
+    "price": 5499,
+    "originalPrice": 6000,
+    "variants": []
+  },
+  {
+    "id": "PRD032",
+    "slug": "belkin-screen-protector-iphone-15-prd032",
+    "name": "Belkin Screen Protector iPhone 15",
+    "type": "Accessory",
+    "brand": "Belkin",
+    "condition": "New",
+    "warranty": "1 Month",
+    "status": "In Stock",
+    "description": "Belkin UltraGlass screen protector with easy alignment",
+    "images": [
+      "/product-images/27806b5a608c652d02dd0e81.webp"
+    ],
+    "price": 3499,
+    "originalPrice": 4000,
+    "variants": []
+  },
+  {
+    "id": "PRD033",
+    "slug": "oneplus-100w-charger-prd033",
+    "name": "OnePlus 100W Charger",
+    "type": "Accessory",
+    "brand": "OnePlus",
+    "condition": "New",
+    "warranty": "6 Months",
+    "status": "In Stock",
+    "description": "OnePlus SuperVOOC 100W dual port charger",
+    "images": [
+      "/product-images/51f7124c92eac651c8e7bc69.webp",
+      "/product-images/334b39db496da00f6c03f862.webp"
+    ],
+    "price": 13999,
+    "originalPrice": 15000,
+    "variants": []
+  },
+  {
+    "id": "PRD034",
+    "slug": "jbl-flip-6-speaker-prd034",
+    "name": "JBL Flip 6 Speaker",
+    "type": "Accessory",
+    "brand": "JBL",
+    "condition": "New",
+    "warranty": "1 Year",
+    "status": "In Stock",
+    "description": "JBL Flip 6 - Waterproof portable Bluetooth speaker",
+    "images": [
+      "/product-images/39efb7cdcbd76780e781be3c.webp",
+      "/product-images/f074feb4fdde9360d43303ba.webp",
+      "/product-images/5045e06241ec60cd923dfdff.webp",
+      "/product-images/3ea840adb7bb4fc5e1b46178.webp"
+    ],
+    "price": 32999,
+    "originalPrice": 35000,
+    "variants": []
+  },
+  {
+    "id": "PRD035",
+    "slug": "sony-wh-1000xm5-headphones-prd035",
+    "name": "Sony WH-1000XM5 Headphones",
+    "type": "Accessory",
+    "brand": "Sony",
+    "condition": "New",
+    "warranty": "1 Year",
+    "status": "In Stock",
+    "description": "Sony WH-1000XM5 - Industry-leading noise cancellation",
+    "images": [
+      "/product-images/0abbcf293495ebcb8d640b00.webp",
+      "/product-images/08641e30de2d7b315543dd48.webp"
+    ],
+    "price": 89999,
+    "originalPrice": 95000,
+    "variants": []
+  },
+  {
+    "id": "PRD036",
+    "slug": "baseus-65w-gan-charger-prd036",
+    "name": "Baseus 65W GaN Charger",
+    "type": "Accessory",
+    "brand": "Baseus",
+    "condition": "New",
+    "warranty": "6 Months",
+    "status": "In Stock",
+    "description": "Baseus 65W GaN 3-port fast charger for laptop and phone",
+    "images": [
+      "/product-images/f3fe7f7b9861e1c026169590.webp",
+      "/product-images/60dbdda87f25295d93856999.webp"
+    ],
+    "price": 10999,
+    "originalPrice": 12000,
+    "variants": []
+  },
+  {
+    "id": "PRD037",
+    "slug": "ugreen-100w-usb-c-cable-prd037",
+    "name": "Ugreen 100W USB-C Cable",
+    "type": "Accessory",
+    "brand": "Ugreen",
+    "condition": "New",
+    "warranty": "3 Months",
+    "status": "In Stock",
+    "description": "Ugreen 100W USB-C to USB-C braided cable with LED display",
+    "images": [
+      "/product-images/eddba74bb6357ae9ae9096f2.webp"
+    ],
+    "price": 6499,
+    "originalPrice": 7000,
+    "variants": []
+  },
+  {
+    "id": "PRD049",
+    "slug": "samsung-45w-travel-adapter-prd049",
+    "name": "Samsung 45W Travel Adapter",
+    "type": "Accessory",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "6 Months",
+    "status": "In Stock",
+    "description": "Samsung UAG BACK COVERS",
+    "images": [
+      "/product-images/85f578d5e282876a43e1eb52.webp",
+      "/product-images/ed2edd25dae5ad9628d4a8d5.webp"
+    ],
+    "price": 10499,
+    "originalPrice": 11000,
+    "variants": []
+  },
+  {
+    "id": "PRD039",
+    "slug": "google-pixel-stand-2-prd039",
+    "name": "Google Pixel Stand 2",
+    "type": "Accessory",
+    "brand": "Google",
+    "condition": "New",
+    "warranty": "6 Months",
+    "status": "In Stock",
+    "description": "Google Pixel Stand 2 - Fast wireless charging for Pixel",
+    "images": [
+      "/product-images/ac3fe3ad680daa07342774f9.webp",
+      "/product-images/ec8cfd18e09980c8a187b2f4.webp"
+    ],
+    "price": 26999,
+    "originalPrice": 28000,
+    "variants": []
+  },
+  {
+    "id": "PRD040",
+    "slug": "nothing-ear-2-prd040",
+    "name": "Nothing Ear 2",
+    "type": "Accessory",
+    "brand": "Nothing",
+    "condition": "New",
+    "warranty": "1 Year",
+    "status": "In Stock",
+    "description": "Nothing Ear 2 - Transparent design with LHDC 5.0",
+    "images": [
+      "/product-images/7ed8d0ea6c55b3c5b7808103.webp",
+      "/product-images/d8e2490175407eaf496940fa.webp"
+    ],
+    "price": 32999,
+    "originalPrice": 35000,
+    "variants": []
+  },
+  {
+    "id": "PRD041",
+    "slug": "ipad-10th-gen-64gb-prd041",
+    "name": "iPad 10th Gen 64GB",
+    "type": "Tablet",
+    "brand": "Apple",
+    "condition": "New",
+    "warranty": "1 Year",
+    "status": "In Stock",
+    "description": "iPad 10th Gen - A14 Bionic with all-screen design",
+    "images": [
+      "/product-images/4964100ced4a2041f89f5c60.webp",
+      "/product-images/7962a0677e80b7cdf4a01da8.webp",
+      "/product-images/01ac57b01b79eade8f926891.webp"
+    ],
+    "price": 174999,
+    "originalPrice": 180000,
+    "variants": []
+  },
+  {
+    "id": "PRD042",
+    "slug": "ipad-air-5-64gb-prd042",
+    "name": "iPad Air 5 64GB",
+    "type": "Tablet",
+    "brand": "Apple",
+    "condition": "New",
+    "warranty": "1 Year",
+    "status": "In Stock",
+    "description": "iPad Air 5 - M1 chip with 10.9-inch Liquid Retina",
+    "images": [
+      "/product-images/98bf1ef7342ae18f162f14b4.webp",
+      "/product-images/956ab140ca1f45ede8126422.webp",
+      "/product-images/cb88c4121a6bb644f46cd152.webp"
+    ],
+    "price": 214999,
+    "originalPrice": 220000,
+    "variants": []
+  },
+  {
+    "id": "PRD043",
+    "slug": "samsung-galaxy-tab-s9-ultra-prd043",
+    "name": "Samsung Galaxy Tab S9 Ultra",
+    "type": "Tablet",
+    "brand": "Samsung",
+    "condition": "New",
+    "warranty": "1 Year",
+    "status": "In Stock",
+    "description": "Galaxy Tab S9 Ultra - 14.6-inch Dynamic AMOLED 2X",
+    "images": [
+      "/product-images/a936dcae5bd833f2ce9748de.webp"
+    ],
+    "price": 339999,
+    "originalPrice": 350000,
+    "variants": []
+  },
+  {
+    "id": "PRD046",
+    "slug": "huawei-watch-gt-4-prd046",
+    "name": "Huawei Watch GT 4",
+    "type": "Smartwatch",
+    "brand": "Huawei",
+    "condition": "New",
+    "warranty": "6 Months",
+    "status": "In Stock",
+    "description": "Huawei Watch GT 4 - 2-week battery life with SpO2 monitoring",
+    "images": [
+      "/product-images/1ea162991164742f1ac3db3d.webp",
+      "/product-images/f7957d37c3a553a31a9eb0c3.webp"
+    ],
+    "price": 52999,
+    "originalPrice": 55000,
+    "variants": []
+  },
+  {
+    "id": "PRD047",
+    "slug": "realme-buds-air-5-pro-prd047",
+    "name": "RealMe Buds Air 5 Pro",
+    "type": "Accessory",
+    "brand": "RealMe",
+    "condition": "New",
+    "warranty": "6 Months",
+    "status": "In Stock",
+    "description": "RealMe Buds Air 5 Pro - 50dB ANC with LDAC support",
+    "images": [
+      "/product-images/17ca4de817bd738a218a09c1.webp"
+    ],
+    "price": 23999,
+    "originalPrice": 25000,
+    "variants": []
+  },
+  {
+    "id": "PRD048",
+    "slug": "apple-magsafe-charger-prd048",
+    "name": "Apple MagSafe Charger",
+    "type": "Accessory",
+    "brand": "Apple",
+    "condition": "New",
+    "warranty": "6 Months",
+    "status": "In Stock",
+    "description": "Apple MagSafe wireless charger for iPhone 12 and later",
+    "images": [
+      "/product-images/e0201679f1c6eeebaf524501.webp"
+    ],
+    "price": 11499,
+    "originalPrice": 12000,
+    "variants": []
+  },
+  {
+    "id": "def596a9-a2f5-48df-9780-2110a1eb178c",
+    "slug": "pixel-6-def596a9-a2f5-48df-9780-2110a1eb178c",
+    "name": "Pixel 6",
+    "type": "Mobile",
+    "brand": "Google pixel",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "Display size 6.4 50MP 2160p 8GB RAM 4614mAh",
+    "images": [
+      "/product-images/3f7fa7483488a0862be1d6be.webp",
+      "/product-images/fb2f5896e244d3afb0302c09.webp"
+    ],
+    "price": 61000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 61000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "69696f7d-3bd3-450f-8e7d-d5a800c6a829",
+    "slug": "google-pixel-7-69696f7d-3bd3-450f-8e7d-d5a800c6a829",
+    "name": "Google  Pixel  7",
+    "type": "Mobile",
+    "brand": "Google pixel",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "Google Pixel 7 8GB RAM 128GB Meet Pixel 7. Powered by Google Tensor G2, it’s fast, secure, and helpful, with advanced photo and video features and amazing battery life. Hello, Hollywood. Keep your subject in focus and blur the background for a dramatic effect with Cinematic Blur. The brains behind Pixel 7. Google Tensor G2 makes Pixel faster, more efficient, and more secure. Secure to the core. The Titan M2 chip and Google Tensor security core add multiple layers of security. Switch over, don’t start over. Pixel makes I t easy to transfer apps, photos, messages, and contacts in a few steps. Made to work together. Get personalized help throughout your day with Pixel phones, earbuds, and the Google Pixel Watch. Thought fully designed. Pixel 7 is beautifully designed with recycled materials. Displa y The 6.3-inch Smooth Display adjusts up to 90Hz for smoother, more responsive performance. Advanced rear camera Pixel 7’s dual rear camera system has wide and ultrawide lenses with up to 8x Super Res Zoom to help you capture memories in stunning color and detail. 10.8 MP front camera The front camera has 4K video and Guided Frame, which helps people with low vision take better selfies. Categories: Google, Mobile Phones Tags: 128GB, 7, 8GB, Google, Google Pixel 7 8GB RAM 128GB, Pixel, Ram",
+    "images": [
+      "/product-images/a4c094771c42147df2485386.webp",
+      "/product-images/45eaaa0b96d18abe99b1ebab.webp",
+      "/product-images/25cfc1c44914e1f9834deca2.webp"
+    ],
+    "price": 70000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "8GB / 128GB",
+        "price": 70000,
+        "originalPrice": 0,
+        "kokoAmount": 26217.228464419473,
+        "cardAmount": 72450
+      }
+    ]
+  },
+  {
+    "id": "00bafe68-89c9-4613-9d17-c37372f5cadc",
+    "slug": "pixel-8-00bafe68-89c9-4613-9d17-c37372f5cadc",
+    "name": "Pixel 8",
+    "type": "Mobile",
+    "brand": "Google pixel",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.2\" 1080x2400 pixels 50MP 2160p 8GB RAM Google Tensor G3 4575mAh 27W 18W",
+    "images": [
+      "/product-images/247c281bfc1030ddc408b5b3.webp"
+    ],
+    "price": 88000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "8GB / 128GB",
+        "price": 88000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "f26e2e6e-a2fd-4e33-9297-f38e6b171657",
+    "slug": "pixel-8-pro-f26e2e6e-a2fd-4e33-9297-f38e6b171657",
+    "name": "Pixel 8 pro",
+    "type": "Mobile",
+    "brand": "Google pixel",
+    "condition": "Pre-Owned",
+    "warranty": "",
+    "status": "In Stock",
+    "description": "6.7\" 1344x2992 pixels 50MP 2160p",
+    "images": [
+      "/product-images/1d759bc34ca71ee9a5551d2d.webp",
+      "/product-images/d5cb7392d48aaa1e233dddba.webp",
+      "/product-images/e4692f1d47f69f525054f945.webp"
+    ],
+    "price": 129000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 129000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "4e245f37-c0d6-4b6c-8e99-62a4c26e69a0",
+    "slug": "pixel-8a-4e245f37-c0d6-4b6c-8e99-62a4c26e69a0",
+    "name": "pixel 8A",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.1\" 1080x2400 pixels 64MP 2160p",
+    "images": [
+      "/product-images/e3f24ed48f69100bc0f6fc2d.webp",
+      "/product-images/7df6893115435bb63be60bbd.webp",
+      "/product-images/03b7f7488c2a3a3c30c111c6.webp"
+    ],
+    "price": 84000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 84000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "84971b62-7185-432e-b5b6-55608f2b5937",
+    "slug": "iphone-12-84971b62-7185-432e-b5b6-55608f2b5937",
+    "name": "IPHONE 12",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.1\" 1170x2532 pixels 12MP 2160p 4GB RAM Apple A14 Bionic 2815mAh PD2.015W",
+    "images": [
+      "/product-images/37fdf639e8f868ef032eddcd.webp",
+      "/product-images/1571a1548f5703d8167d1370.webp",
+      "/product-images/71ae778c163aa34f3b89cece.webp",
+      "/product-images/4fe3b198d304dddf408e25d9.webp"
+    ],
+    "price": 84000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 84000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "59d515ac-f314-4a2a-aa93-7e0820d095f2",
+    "slug": "iphone-12-pro-59d515ac-f314-4a2a-aa93-7e0820d095f2",
+    "name": "IPHONE 12 PRO",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.1\" 1170x2532 pixels 12MP 2160p 6GB RAM Apple A14 Bionic 2815mAh PD2.015W",
+    "images": [
+      "/product-images/722d30e32ae76385091bb9d1.webp",
+      "/product-images/97248e8a7bd60c4d5dcf7bf0.webp",
+      "/product-images/06969da92dfbba19e9a3448e.webp",
+      "/product-images/48080b1048952f6c6cad5b34.webp"
+    ],
+    "price": 113000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "8GB / 256GB",
+        "price": 113000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "6c2d44db-0880-4e15-ac50-a7c5a40e5d51",
+    "slug": "iphone-12-pro-max-6c2d44db-0880-4e15-ac50-a7c5a40e5d51",
+    "name": "IPHONE 12 PRO MAX",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.7\" 1284x2778 pixels 12MP 2160p 6GB RAM Apple A14 Bionic 3687mAh PD2.015W Released 2020, November 13 228g, 7.4mm thickness iOS 14.1, up to iOS 26.5 128GB/256GB/512GB storage, no card slot READ OUR REVIEW 16%",
+    "images": [
+      "/product-images/32381a0d527fbc1864336343.webp",
+      "/product-images/6bebc9ba512da74e5b0deaaa.webp",
+      "/product-images/b7d7b3cd4b570b9646d9faa5.webp"
+    ],
+    "price": 130000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "256GB",
+        "price": 130000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "9b873ec3-9744-4100-89f7-d48b270d5232",
+    "slug": "iphone-13-9b873ec3-9744-4100-89f7-d48b270d5232",
+    "name": "IPHONE 13",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.1\" 1170x2532 pixels 12MP 2160p 4GB RAM Apple A15 Bionic 3240mAh PD2.0",
+    "images": [
+      "/product-images/395a8c62a9a2ddeae8c0c393.webp",
+      "/product-images/5284e585a80c0f29e1ae6a74.webp",
+      "/product-images/5cf4540cf49467629f9badc4.webp"
+    ],
+    "price": 108000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 108000,
+        "originalPrice": 0,
+        "kokoAmount": 40449.43820224719,
+        "cardAmount": 111779.99999999999
+      },
+      {
+        "label": "256GB",
+        "price": 113000,
+        "originalPrice": 0,
+        "kokoAmount": 42322.097378277154,
+        "cardAmount": 116954.99999999999
+      }
+    ]
+  },
+  {
+    "id": "a8b7269d-488a-47fd-93e8-019d524aabf3",
+    "slug": "iphone-14-a8b7269d-488a-47fd-93e8-019d524aabf3",
+    "name": "IPHONE 14",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.1\" 1170x2532 pixels 12MP 2160p 6GB RAM Apple A15 Bionic 3279mAh PD2.0 15W",
+    "images": [
+      "/product-images/a473c53d705df4423bf0f4b6.webp",
+      "/product-images/10fa13ea39236cf8e5df839a.webp"
+    ],
+    "price": 132000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "256GB",
+        "price": 132000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "04f5a625-53db-480f-9e25-81b3d2037498",
+    "slug": "iphone-14-pro-04f5a625-53db-480f-9e25-81b3d2037498",
+    "name": "IPHONE 14 PRO",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.1\" 1179x2556 pixels 48MP 2160p 6GB RAM Apple A16 Bionic 3200mAh PD2.0 15",
+    "images": [
+      "/product-images/5c722270af3ddcb108f7ac63.webp",
+      "/product-images/524855fc35f793cccab6206c.webp",
+      "/product-images/ce6966e1ea3719b7033a675d.webp"
+    ],
+    "price": 179000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 179000,
+        "originalPrice": 0,
+        "kokoAmount": 67041.19850187266,
+        "cardAmount": 185265
+      },
+      {
+        "label": "256GB",
+        "price": 186000,
+        "originalPrice": 0,
+        "kokoAmount": 69662.9213483146,
+        "cardAmount": 192509.99999999997
+      }
+    ]
+  },
+  {
+    "id": "488ff082-8d4c-4b37-b6e0-376de7fbf12a",
+    "slug": "iphone-15-488ff082-8d4c-4b37-b6e0-376de7fbf12a",
+    "name": "IPHONE 15",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.1\" 1179x2556 pixels 48MP 2160p 6GB RAM Apple A16 Bionic 3349mAh PD2.0 15W",
+    "images": [
+      "/product-images/a6beec66bc5b49a90148932f.webp",
+      "/product-images/9689bf0ab457f42da8dc1903.webp"
+    ],
+    "price": 165000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 165000,
+        "originalPrice": 0,
+        "kokoAmount": 61797.752808988764,
+        "cardAmount": 170775
+      },
+      {
+        "label": "256GB",
+        "price": 175000,
+        "originalPrice": 0,
+        "kokoAmount": 65543.07116104869,
+        "cardAmount": 181125
+      }
+    ]
+  },
+  {
+    "id": "c868df49-930f-48f7-9b00-6c39995d16ab",
+    "slug": "iphone-15-pro-max-c868df49-930f-48f7-9b00-6c39995d16ab",
+    "name": "IPHONE 15 PRO MAX",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.7\" 1290x2796 pixels 48MP 2160p 8GB RAM Apple A17 Pro 4441mAh PD2.0 15W",
+    "images": [
+      "/product-images/d4e1f52368fbbb25007cb177.webp",
+      "/product-images/07ef689df277cdfb6e79fd0d.webp",
+      "/product-images/4d867be37489486bd6e045df.webp",
+      "/product-images/e9394395a0cdd251d0a1eaed.webp"
+    ],
+    "price": 258000,
+    "originalPrice": 268000,
+    "variants": [
+      {
+        "label": "256GB",
+        "price": 258000,
+        "originalPrice": 268000,
+        "kokoAmount": 96629.21348314606,
+        "cardAmount": 267030
+      }
+    ]
+  },
+  {
+    "id": "edb28360-e4e4-4710-9d13-c7277eb3095c",
+    "slug": "iphone-16-edb28360-e4e4-4710-9d13-c7277eb3095c",
+    "name": "IPHONE 16",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "",
+    "status": "In Stock",
+    "description": "6.1\" 1179x2556 pixels 48MP 2160p 8GB RAM Apple A18 3561mAh PD2.0 25W",
+    "images": [
+      "/product-images/d3ccb045f34dedf9b1a87cf9.webp",
+      "/product-images/42064d6067892f44d650e9f0.webp",
+      "/product-images/77335120248e9d643cc68b3e.webp",
+      "/product-images/f3561dc44689d59e9cf1d232.webp",
+      "/product-images/7275450881af3e4efd5080e1.webp"
+    ],
+    "price": 210000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 210000,
+        "originalPrice": 0,
+        "kokoAmount": 78651.68539325842,
+        "cardAmount": 217349.99999999997
+      }
+    ]
+  },
+  {
+    "id": "7c63e194-3971-41f5-8149-f34cf7cd33fe",
+    "slug": "iphone-16-pro-7c63e194-3971-41f5-8149-f34cf7cd33fe",
+    "name": "IPHONE 16 PRO",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.3\" 1206x2622 pixels 48MP 2160p 8GB RAM Apple A18 Pro 3582mAh PD2.0 25W",
+    "images": [
+      "/product-images/5599743dc6e2a3835ce9ba93.webp"
+    ],
+    "price": 265000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 265000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "cf356e84-8268-48c8-905d-9c9071639010",
+    "slug": "iphone-16-pro-max-cf356e84-8268-48c8-905d-9c9071639010",
+    "name": "IPHONE 16 PRO MAX",
+    "type": "Mobile",
+    "brand": "Apple",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.9\" 1320x2868 pixels 48MP 2160p",
+    "images": [
+      "/product-images/0fe4321e3b28fdb7d773b2cc.webp",
+      "/product-images/fa638058136e6c20d0a7f221.webp",
+      "/product-images/aaf7063f8855515a1a8f885f.webp"
+    ],
+    "price": 315000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "256GB",
+        "price": 315000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "a5502e4b-4e8a-4822-addf-966681f322c7",
+    "slug": "samaung-m07-a5502e4b-4e8a-4822-addf-966681f322c7",
+    "name": "SAMAUNG M07",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Buy the Samsung Galaxy M07 in Sri Lanka from French mobile. Enjoy a big 6.7-inch 90Hz display, 50MP dual camera, Android 15 with One UI 7, and a 5000mAh battery with 25W fast charging.",
+    "images": [
+      "/product-images/84a57c8a1827860ee3662cd9.webp",
+      "/product-images/fe176e4f1c94f7d96a3aa7e7.webp"
+    ],
+    "price": 38900,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "4GB / 64GB",
+        "price": 38900,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "7932951e-772d-45a1-9705-b6a9db86e964",
+    "slug": "samsung-f07-7932951e-772d-45a1-9705-b6a9db86e964",
+    "name": "SAMSUNG F07",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Buy the Samsung Galaxy F07 in Sri Lanka from French mobile. Get a 6.7-inch HD+ 90Hz display, 50MP dual camera, Helio G99 performance, and a 5000mAh battery for dependable daily use.",
+    "images": [
+      "/product-images/9370ab466b494a1a6fcc8437.webp",
+      "/product-images/74e8a96c8ae92478ed522f14.webp"
+    ],
+    "price": 37500,
+    "originalPrice": 42000,
+    "variants": [
+      {
+        "label": "4GB / 64GB",
+        "price": 37500,
+        "originalPrice": 42000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "a8bf7512-e14c-4998-883e-5f4e63b5bc18",
+    "slug": "samsung-a07-a8bf7512-e14c-4998-883e-5f4e63b5bc18",
+    "name": "SAMSUNG A07",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Buy the Samsung Galaxy A07 in Sri Lanka from French mobile. A budget-friendly smartphone with a large 6.7″ display, dependable performance, 50MP camera, long-lasting battery, and official warranty with easy installments.",
+    "images": [
+      "/product-images/dfedb4c52c0f05155841fb44.webp",
+      "/product-images/e01fa3bbfda924e6fde198d9.webp",
+      "/product-images/b5041c9d17079b901598cfab.webp"
+    ],
+    "price": 37000,
+    "originalPrice": 38500,
+    "variants": [
+      {
+        "label": "4GB / 64GB",
+        "price": 37000,
+        "originalPrice": 38500,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "4GB / 128GB",
+        "price": 43000,
+        "originalPrice": 45500,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "6GB / 128GB",
+        "price": 47000,
+        "originalPrice": 48500,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "8GB / 256GB",
+        "price": 52500,
+        "originalPrice": 55000,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "83654d8f-f22f-48b1-8e2a-e4ec9192d8d0",
+    "slug": "samsung-a17-5g-83654d8f-f22f-48b1-8e2a-e4ec9192d8d0",
+    "name": "SAMSUNG A17 5G",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "6.7\" 1080x2340 pixels 50MP 1080p 4-8GB RAM Exynos 1330 5000mAh 25W",
+    "images": [
+      "/product-images/c5992df819dca611cd77cb18.webp",
+      "/product-images/7d92071b90abd56c7a207e97.webp"
+    ],
+    "price": 68500,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "6GB / 128GB",
+        "price": 68500,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "8GB / 256GB",
+        "price": 75900,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "e8aa8f68-f153-4c89-9a35-b2a8a612a568",
+    "slug": "samsung-m17-5g-e8aa8f68-f153-4c89-9a35-b2a8a612a568",
+    "name": "SAMSUNG M17 5G",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Buy the Samsung Galaxy M17 5G in Sri Lanka from French mobile. Enjoy a 6.7-inch FHD+ 90Hz Super AMOLED display, 50MP OIS triple camera, IP54 durability, and a 5000mAh battery with 25W fast charging.",
+    "images": [
+      "/product-images/083bc954711bd5a24b089113.webp",
+      "/product-images/467b9064c0b78ab7777a5c0d.webp"
+    ],
+    "price": 67000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "6GB / 128GB",
+        "price": 67000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "3922c10e-bf43-489f-aea6-bfa14ee9689a",
+    "slug": "samsung-a26-5g-3922c10e-bf43-489f-aea6-bfa14ee9689a",
+    "name": "SAMSUNG A26 5G",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Buy the Samsung Galaxy A26 5G in Sri Lanka from French mobile. A powerful mid-range 5G smartphone with a vibrant 6.7″ Super AMOLED 120Hz display, reliable performance, versatile cameras, and official warranty with easy installment options.",
+    "images": [
+      "/product-images/f10dc9284a6d006f40bd80be.webp",
+      "/product-images/68199ccc228eb917dcae9a1a.webp",
+      "/product-images/bd4cc8ef32c5a02c31fecb6c.webp",
+      "/product-images/34ce2a78198eba62a8dbe57f.webp"
+    ],
+    "price": 71000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "6GB / 128GB",
+        "price": 71000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "8GB / 256GB",
+        "price": 83000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "10978604-18f6-49ce-820e-b04df99786af",
+    "slug": "samsung-a36-5g-10978604-18f6-49ce-820e-b04df99786af",
+    "name": "SAMSUNG A36 5G",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Buy the Samsung Galaxy A36 5G in Sri Lanka from French Mobile. A powerful 5G smartphone with a large display, robust performance, long-lasting battery, and official warranty with easy installment options.",
+    "images": [
+      "/product-images/2e22f912020f5221f709c33a.webp",
+      "/product-images/869ff1c9485e979c72c511ff.webp",
+      "/product-images/08e221714ac15c6544b3b0e1.webp"
+    ],
+    "price": 89500,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "8GB / 128GB",
+        "price": 89500,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "12GB / 256GB",
+        "price": 103500,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "6d485ef4-eceb-4985-b9d2-4d0ae235f3ea",
+    "slug": "samsung-a37-5g-6d485ef4-eceb-4985-b9d2-4d0ae235f3ea",
+    "name": "SAMSUNG A37 5G",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Samsung Galaxy A37 Sri Lanka edition delivers smooth performance, 120Hz Super AMOLED display, 5G connectivity, and 5000mAh battery. Buy Samsung Galaxy A37 Sri Lanka from French Mobile. one year warranty, and installment options.",
+    "images": [
+      "/product-images/efb4d87bc63a09dde6c8a94a.webp",
+      "/product-images/c9804ee58856ff1e5e2231be.webp",
+      "/product-images/9ac9c698bb8d3ad659520aa7.webp",
+      "/product-images/a8b172c2c74c7bc2baef49f7.webp"
+    ],
+    "price": 103500,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "8GB / 256GB",
+        "price": 103500,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "fa1fc6b8-2a77-42cf-85e0-b6d91ff207bb",
+    "slug": "samsung-a56-5g-fa1fc6b8-2a77-42cf-85e0-b6d91ff207bb",
+    "name": "SAMSUNG A56 5G",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Buy the Samsung Galaxy A56 5G in Sri Lanka from French Mobile. A premium mid-range 5G smartphone with a smooth AMOLED display, powerful performance, advanced cameras, and official warranty with easy installments.",
+    "images": [
+      "/product-images/d5f3b35e7334e592266d0025.webp",
+      "/product-images/8de0f6d859aa81e340ff10c6.webp"
+    ],
+    "price": 125500,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "8GB / 256GB",
+        "price": 125500,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "4c119fdc-9795-4fa9-8248-b7db483edd5d",
+    "slug": "samsung-a57-5g-4c119fdc-9795-4fa9-8248-b7db483edd5d",
+    "name": "SAMSUNG A57 5G",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "",
+    "status": "In Stock",
+    "description": "The Samsung Galaxy A57 5G delivers flagship-inspired design, powerful Exynos 1680 performance, a stunning 120Hz Super AMOLED+ display, advanced AI features, and a long-lasting 5000mAh battery. Buy the Samsung Galaxy A57 in Sri Lanka from French mobile. with official warranty, installment plans, and islandwide delivery.",
+    "images": [
+      "/product-images/445a680edc1a678c235af5de.webp",
+      "/product-images/b7973df81db5b76bb4044429.webp"
+    ],
+    "price": 115000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "8GB / 128GB",
+        "price": 115000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "12GB / 256GB",
+        "price": 119500,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "b8571bc8-d390-48c9-a8da-b4d874c8bbdb",
+    "slug": "samsung-s26-b8571bc8-d390-48c9-a8da-b4d874c8bbdb",
+    "name": "SAMSUNG S26",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "6.3\" 1080x2340 pixels 50MP 4320p 12GB RAM Snapdragon 8 Elite Gen 5 4300mAh 25W 15W",
+    "images": [
+      "/product-images/ad327b3995b28df91eab6ada.webp",
+      "/product-images/e87706c0f25c1efed9586916.webp"
+    ],
+    "price": 245000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 245000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "9674184c-2253-4b47-95ec-c140ddfa9177",
+    "slug": "samsung-s25-ultra-tdra-9674184c-2253-4b47-95ec-c140ddfa9177",
+    "name": "SAMSUNG S25 ULTRA TDRA",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "DISPLAY Type\tDynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak) Size\t6.9 inches, 116.9 cm2 (~92.5% screen-to-body ratio) Resolution\t1440 x 3120 pixels, 19.5:9 ratio (~498 ppi density) Protection\tCorning Gorilla Armor 2 DX anti-reflective coating",
+    "images": [
+      "/product-images/0a18536b2e10ebd2cd711109.webp",
+      "/product-images/a62d7b44e557d6c65756bbd8.webp",
+      "/product-images/572b96821acb4989472e262d.webp"
+    ],
+    "price": 285000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 285000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "ef5132d8-8cec-4e62-81d6-50310a5514b8",
+    "slug": "samsung-s26-ultra-ef5132d8-8cec-4e62-81d6-50310a5514b8",
+    "name": "SAMSUNG S26 ULTRA",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "6.9\" 1440x3120 pixels 200MP 4320p 12/16GB RAM Snapdragon 8 Elite Gen 5 5000mAh 60W 25W",
+    "images": [
+      "/product-images/2b64e5d39df44985b4960824.webp",
+      "/product-images/00cc67b05b3c7bf71bbf3caa.webp"
+    ],
+    "price": 328000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 328000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "12GB / 512GB",
+        "price": 398000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "72bea64e-b6eb-45a6-917f-d5fbffcc0702",
+    "slug": "samsung-fold-7-72bea64e-b6eb-45a6-917f-d5fbffcc0702",
+    "name": "SAMSUNG FOLD 7",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "8.0\" 1968x2184 pixels 200MP 4320p 12/16GB RAM Snapdragon 8 Elite 4400mAh 25W15W Released 2025, July 25 215g, 4.2mm thickness Android 16, up to 7 major upgrades, One UI 8 256GB/512GB/1TB storage, no card slot",
+    "images": [
+      "/product-images/c37fafc069d4d92139bc089c.webp",
+      "/product-images/84e4028fc3bd528040784cec.webp",
+      "/product-images/8f82277c7739735514b51bf7.webp"
+    ],
+    "price": 442000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 442000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "35553144-1cb8-48ae-bf28-8c2569361218",
+    "slug": "ipad-a16-wifi-35553144-1cb8-48ae-bf28-8c2569361218",
+    "name": "IPAD A16 WIFI",
+    "type": "IPad",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "Apple Care Warranty",
+    "status": "In Stock",
+    "description": "11.0\" 1640x2360 pixels 12MP 2160p 6GB RAM Apple A16 Bionic 45W",
+    "images": [
+      "/product-images/c62245175aba4d551433baa4.webp",
+      "/product-images/acebcb82bc916788c67c3adb.webp",
+      "/product-images/c9a42300aceedeaa110e188f.webp"
+    ],
+    "price": 165000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "128GB",
+        "price": 165000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      },
+      {
+        "label": "256GB",
+        "price": 210000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "b81c351b-56f0-4f03-84f6-00dcbfe1ae2e",
+    "slug": "ipad-air-m3-wifi-b81c351b-56f0-4f03-84f6-00dcbfe1ae2e",
+    "name": "IPAD AIR M3 WIFI",
+    "type": "IPad",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "Apple Care Warranty",
+    "status": "In Stock",
+    "description": "11.0\" 1640x2360 pixels 12MP 2160p 8GB RAM Apple M3 7606mAh",
+    "images": [
+      "/product-images/4969b825b2f4f4d0b471212d.webp",
+      "/product-images/43c11cecff5afe48653a3419.webp",
+      "/product-images/618dfd53b91cdb4ee6a6c010.webp"
+    ],
+    "price": 275000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "256GB",
+        "price": 275000,
+        "originalPrice": 0,
+        "kokoAmount": 0,
+        "cardAmount": 0
+      }
+    ]
+  },
+  {
+    "id": "9079cc8a-dc32-4a34-a8c0-98a70f164ccf",
+    "slug": "macbook-air-m4-9079cc8a-dc32-4a34-a8c0-98a70f164ccf",
+    "name": "MACBOOK AIR M4",
+    "type": "MACBOOK",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "Apple Care Warranty",
+    "status": "In Stock",
+    "description": "13.6-inch (diagonal) LED-backlit display with IPS technology;2 2560-by-1664 native resolution at 224 pixels per inch 500 nits brightness",
+    "images": [
+      "/product-images/06ad0424c0ca02a1cfdbb960.webp",
+      "/product-images/6dfe330f2d3c5e6449539e95.webp",
+      "/product-images/dce75ba3c27ae647c28752ac.webp"
+    ],
+    "price": 415000,
+    "originalPrice": 415000,
+    "variants": []
+  },
+  {
+    "id": "49ac04ad-97f3-4042-a8cd-6067eb92ad63",
+    "slug": "macbook-air-m5-49ac04ad-97f3-4042-a8cd-6067eb92ad63",
+    "name": "MACBOOK AIR M5",
+    "type": "MACBOOK",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "Apple Care Warranty",
+    "status": "In Stock",
+    "description": "MacBook Air M5 in Sri Lanka. Discover Apple’s latest MacBook Air with powerful Apple silicon, sleek design, and all-day battery life. Buy now from French mobile. with easy installments and islandwide delivery.",
+    "images": [
+      "/product-images/4b417a5613749bd8063b9868.webp",
+      "/product-images/0487994bebe32e451513955c.webp"
+    ],
+    "price": 453000,
+    "originalPrice": 453000,
+    "variants": []
+  },
+  {
+    "id": "5ba7597c-91bf-4768-b888-22c3e34bc2a8",
+    "slug": "macbook-neo-5ba7597c-91bf-4768-b888-22c3e34bc2a8",
+    "name": "MACBOOK NEO",
+    "type": "MACBOOK",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "Apple Care Warranty",
+    "status": "In Stock",
+    "description": "Macbook Neo 8 (256GB 13-inch) delivers powerful A18 Pro performance, a stunning Liquid Retina display, and long-lasting battery life—perfect for students, work, and everyday use.",
+    "images": [
+      "/product-images/50f9b0599b5907e91c176ad1.webp",
+      "/product-images/adecaa84285307c7d96e5bca.webp"
+    ],
+    "price": 292000,
+    "originalPrice": 292000,
+    "variants": []
+  },
+  {
+    "id": "51213093-76df-41e6-897f-2b992b9e8a46",
+    "slug": "apple-airpods-4-51213093-76df-41e6-897f-2b992b9e8a46",
+    "name": "APPLE AIRPODS 4",
+    "type": "Accessories",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "Apple Care Warranty",
+    "status": "In Stock",
+    "description": "the Next Of Sound, Comfort,And Noise Control. Personalised Spatial Audio with dynamic head Tracking voice lsostion, Hey Siri, and Siri lnteractions Store pickup (1-2 Working Days) Islandwide Deliver (3-5 Working days)",
+    "images": [
+      "/product-images/d5ac97a536e6a8c1d5a14872.webp",
+      "/product-images/1f506045340b9fc344f4bb9c.webp",
+      "/product-images/0cf5819c43be7f0d23581ab4.webp"
+    ],
+    "price": 42000,
+    "originalPrice": 49000,
+    "variants": []
+  },
+  {
+    "id": "a25a35b1-f5d4-41a6-9d92-7207817fd036",
+    "slug": "porodo-trackfit-pro-smart-bracelet-fitness-tracker-with-display-app-a25a35b1-f5d4-41a6-9d92-7207817fd036",
+    "name": "Porodo Trackfit Pro Smart Bracelet Fitness Tracker with Display App",
+    "type": "Accessories",
+    "brand": "Smart Bands",
+    "condition": "Brand New",
+    "warranty": "",
+    "status": "In Stock",
+    "description": "Smart fitness bracelet with clear display Tracks steps, calories, heart rate & sleep Mobile app connectivity for detailed insights Lightweight and comfortable for daily wear Long battery life with smart notifications 6 Months Warranty",
+    "images": [
+      "/product-images/689bb1fe8959ec7e60da1e5d.webp",
+      "/product-images/b49bed5970fe04f6a7905f5f.webp"
+    ],
+    "price": 12000,
+    "originalPrice": 14500,
+    "variants": []
+  },
+  {
+    "id": "43cbd418-bb25-4fa9-8b95-be0d60dbcd00",
+    "slug": "google-pixel-7-pro-43cbd418-bb25-4fa9-8b95-be0d60dbcd00",
+    "name": "Google pixel 7 PRO",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Processor: Google Tensor G2 Display: 6.7 inches Camera: Triple Camera Battery: Li-Po 5000mAh 1 Year Warranty",
+    "images": [
+      "/product-images/82c83b4188c62ebe77b665be.webp",
+      "/product-images/b55eab67abc175c5a32e1367.webp"
+    ],
+    "price": 135500,
+    "originalPrice": 139500,
+    "variants": [
+      {
+        "label": "12GB / 128GB",
+        "price": 135500,
+        "originalPrice": 139500,
+        "kokoAmount": 50749.06367041199,
+        "cardAmount": 140242.5
+      }
+    ]
+  },
+  {
+    "id": "4aa7f931-b369-4272-9b22-c39167cac2d3",
+    "slug": "google-pixel-8-4aa7f931-b369-4272-9b22-c39167cac2d3",
+    "name": "Google pixel 8",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Processor: Google Tensor G Display: 6.17 inches Camera: 50 MP + 12 MP Battery: Li-Po 4485mAh 1 Year Warranty",
+    "images": [
+      "/product-images/f69dae583e1c435006452ce0.webp",
+      "/product-images/648461b36ac405a60f181a75.webp",
+      "/product-images/ebb17dd1a2e89166f2df72ef.webp"
+    ],
+    "price": 171500,
+    "originalPrice": 175500,
+    "variants": [
+      {
+        "label": "Standard",
+        "price": 171500,
+        "originalPrice": 175500,
+        "kokoAmount": 64232.20973782771,
+        "cardAmount": 177502.5
+      }
+    ]
+  },
+  {
+    "id": "da37a71c-9f04-471b-b378-58b4138da9ca",
+    "slug": "google-pixel-10-da37a71c-9f04-471b-b378-58b4138da9ca",
+    "name": "Google pixel 10",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Display: 6.3 inches Camera: 48 MP wide 13 MP ultrawide Battery: Li-Ion 4970 Performance: Google Tensor G5 (3 nm) 6 Months Hardware+ 1 Year Software Warranty",
+    "images": [
+      "/product-images/f44769fb3cefbeaf98200881.webp",
+      "/product-images/26bf54d5413fc54c39918d75.webp",
+      "/product-images/ccbcf73da7446c17d1d8ece0.webp",
+      "/product-images/265dfe10a87abc6864a82503.webp"
+    ],
+    "price": 220500,
+    "originalPrice": 247500,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 220500,
+        "originalPrice": 247500,
+        "kokoAmount": 82584.26966292135,
+        "cardAmount": 228217.49999999997
+      }
+    ]
+  },
+  {
+    "id": "c66f8e11-f824-4dcc-a210-30c06bbabe49",
+    "slug": "google-pixel-10-pro-5g-c66f8e11-f824-4dcc-a210-30c06bbabe49",
+    "name": "Google pixel 10 pro 5G",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Brand New",
+    "warranty": "",
+    "status": "In Stock",
+    "description": "Display: 6.3 inches Battery: Li-Ion 4870 mAh, non-removable Performance: Google Tensor G5 (3 nm) 1 Year Warranty",
+    "images": [
+      "/product-images/2f187c29b9cafea3bb17b0d6.webp",
+      "/product-images/c326938fd293f806e4137920.webp",
+      "/product-images/fa4a4a40dad2b24ecaff95c7.webp"
+    ],
+    "price": 308500,
+    "originalPrice": 315000,
+    "variants": [
+      {
+        "label": "16GB / 128GB",
+        "price": 308500,
+        "originalPrice": 315000,
+        "kokoAmount": 115543.07116104868,
+        "cardAmount": 319297.5
+      }
+    ]
+  },
+  {
+    "id": "c18a2cc0-46ee-4943-b390-a6bc2bed59a3",
+    "slug": "weofly-clipfits-lite-earbuds-c18a2cc0-46ee-4943-b390-a6bc2bed59a3",
+    "name": "Weofly clipFits Lite Earbuds",
+    "type": "Accessories",
+    "brand": "Earbuds",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Effortless Clip-on Design 10mm dynamic driver & HD sound quality 20 Hours Music Play-time with Charging Case 4.3g Ultra-light Single Earbuds IPX4 Water Resistance 1 Year Warranty",
+    "images": [
+      "/product-images/cfdf40dea93c072c9f3c3c7a.webp",
+      "/product-images/3e5bde05091ec92b3bd90d45.webp",
+      "/product-images/fcd89a0eca4e87586f32d0b2.webp"
+    ],
+    "price": 8000,
+    "originalPrice": 12500,
+    "variants": []
+  },
+  {
+    "id": "f83eeb33-05c3-4b65-b55e-7fedb124c3b4",
+    "slug": "maxwell-power-pro-pd-35w-20000mah-power-bank-f83eeb33-05c3-4b65-b55e-7fedb124c3b4",
+    "name": "Maxwell Power Pro PD 35W 20000mAh Power Bank",
+    "type": "Accessories",
+    "brand": "Power Bank",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Up to 35 W Output Power Dual or Triple Output Ports Compact and Sturdy Design 1 Year Warranty",
+    "images": [
+      "/product-images/829bed8fdc6ba8caa3e462f7.webp"
+    ],
+    "price": 17500,
+    "originalPrice": 17500,
+    "variants": []
+  },
+  {
+    "id": "e97bfee3-9550-4dd0-8f70-82003ba1ebba",
+    "slug": "apple-watch-ultra-3-49mm-natural-titanium-gps-cellular-bright-blue-trail-loop-band-apple-e97bfee3-9550-4dd0-8f70-82003ba1ebba",
+    "name": "Apple Watch Ultra 3 49MM Natural Titanium GPS + Cellular – Bright Blue Trail Loop Band Apple",
+    "type": "APPLE WATCH",
+    "brand": "Apple",
+    "condition": "Brand New",
+    "warranty": "Apple Care Warranty",
+    "status": "In Stock",
+    "description": "Bright and Beautiful Display Multiday Battery Life Customize Action Buttons 1 Year Warranty",
+    "images": [
+      "/product-images/8270eab26383616d95691093.webp"
+    ],
+    "price": 296000,
+    "originalPrice": 296000,
+    "variants": []
+  },
+  {
+    "id": "0aa3730f-fec6-44e3-804f-7f40abfea537",
+    "slug": "xiaomi-redmi-a7-pro-4g-4gb-ram-64gb-xiaomi-0aa3730f-fec6-44e3-804f-7f40abfea537",
+    "name": "Xiaomi Redmi A7 Pro 4G 4GB RAM 64GB Xiaomi",
+    "type": "Mobile",
+    "brand": "Xiaomi",
+    "condition": "Brand New",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Display: 6.9-inch HD+ IPS LCD with a 120Hz adaptive refresh rate and 800 nits of peak brightness for clear outdoor viewing. Performance: Powered by the octa-core Unisoc T7250 chipset with UFS 2.2 storage for faster app loading. Camera: 13MP AI dual rear camera with Night mode for low-light shots, and an 8MP front selfie camera. Battery Life: Massive 6,000mAh battery with 15W fast charging, designed to easily last up to two days. 1 Year Company Warranty",
+    "images": [
+      "/product-images/658e0b370fce0480189b6525.webp",
+      "/product-images/195678b4728d8b69ed34008b.webp",
+      "/product-images/c7c4d09f24051c220dfa58a1.webp",
+      "/product-images/19ced3f197bbadf22b53f8f8.webp"
+    ],
+    "price": 57500,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "4GB / 64GB",
+        "price": 57500,
+        "originalPrice": 0,
+        "kokoAmount": 21535.58052434457,
+        "cardAmount": 59512.49999999999
+      }
+    ]
+  },
+  {
+    "id": "887af7ee-8e44-4876-81b9-91f62a2ee475",
+    "slug": "google-pixel-9-887af7ee-8e44-4876-81b9-91f62a2ee475",
+    "name": "GOOGLE PIXEL 9",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "Display: 6.3 inches Camera: 50 MP Dual Rear, 10.5  MP Front Battery: Li-Ion 4700 mAh, non-removable Performance: Google Tensor G4 (4 nm) 1 Year Warranty",
+    "images": [
+      "/product-images/8c6da9c7f765e44c0deab3d8.webp",
+      "/product-images/5a33ef87ee0b177003e4a219.webp"
+    ],
+    "price": 155000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "12GB / 128GB",
+        "price": 155000,
+        "originalPrice": 0,
+        "kokoAmount": 58052.43445692884,
+        "cardAmount": 160425
+      }
+    ]
+  },
+  {
+    "id": "a5ced3ec-9d1f-45eb-a7a4-e27655417bb6",
+    "slug": "google-pixel-9-pro-a5ced3ec-9d1f-45eb-a7a4-e27655417bb6",
+    "name": "GOOGLE PIXEL 9 PRO",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Pre-Owned",
+    "warranty": "1 Year Warranty",
+    "status": "In Stock",
+    "description": "Display: 6.3 inches Camera: 50 MP Dual Rear,  48 MP Front Battery: Li-Ion 4700 mAh, non-removable Performance: Google Tensor G4 (4 nm)",
+    "images": [
+      "/product-images/b8902498098195db1395df72.webp",
+      "/product-images/b85207bd6a5d18a007a916e0.webp"
+    ],
+    "price": 188000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 188000,
+        "originalPrice": 0,
+        "kokoAmount": 70411.9850187266,
+        "cardAmount": 194579.99999999997
+      }
+    ]
+  },
+  {
+    "id": "0ba6c6aa-98fd-43a9-8676-ffb2e40e141f",
+    "slug": "google-pixel-9-pro-xl-0ba6c6aa-98fd-43a9-8676-ffb2e40e141f",
+    "name": "GOOGLE  PIXEL 9 PRO XL",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "Display: 6.8 inches Camera: 50 MP Dual Rear,  42 MP Front Battery: Li-Ion 5060 mAh, non-removable Performance: Google Tensor G4 (4 nm) 1 Year Warranty",
+    "images": [
+      "/product-images/dad4153efca99246a0463faf.webp",
+      "/product-images/6e5fe4326e7568d9bdca2dc5.webp",
+      "/product-images/53c6a344a983c16bba9115ed.webp"
+    ],
+    "price": 198000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "16GB / 256GB",
+        "price": 198000,
+        "originalPrice": 0,
+        "kokoAmount": 74157.30337078653,
+        "cardAmount": 204929.99999999997
+      }
+    ]
+  },
+  {
+    "id": "db1868cc-0119-4764-ad2e-feaa7a8eb0ae",
+    "slug": "samsung-s23fe-db1868cc-0119-4764-ad2e-feaa7a8eb0ae",
+    "name": "SAMSUNG  S23FE",
+    "type": "Mobile",
+    "brand": "Samsung",
+    "condition": "Pre-Owned",
+    "warranty": "6 Months Warranty",
+    "status": "In Stock",
+    "description": "6.4\" 1080x2340 pixels 50MP 4320p 8GB RAM Exynos 2200 4500mAh 25W 10W",
+    "images": [
+      "/product-images/fa943a25ed20a2a3fe45e6c5.webp",
+      "/product-images/e580ac999cba0180635730f2.webp",
+      "/product-images/84b0b12e7a41625919f8c824.webp"
+    ],
+    "price": 95000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "12GB / 256GB",
+        "price": 95000,
+        "originalPrice": 0,
+        "kokoAmount": 35580.52434456928,
+        "cardAmount": 98324.99999999999
+      }
+    ]
+  },
+  {
+    "id": "90e48b08-23e1-438a-b2aa-7fb798696e84",
+    "slug": "dji-osmo-pocket-4p-90e48b08-23e1-438a-b2aa-7fb798696e84",
+    "name": "DJI Osmo Pocket 4P",
+    "type": "camera",
+    "brand": "DJI",
+    "condition": "Brand New",
+    "warranty": "International warranty",
+    "status": "In Stock",
+    "description": "The DJI Osmo Pocket 4P Vlog Combo is a premium, all-in-one vlogging kit built around DJI’s flagship pocket-sized dual-camera gimbal. This specific bundle is highly sought after by solo content creators because it pairs the advanced dual-lens 4P camera with dedicated audio, lighting, and wireless remote control accessories designed to streamline run-and-gun filmmaking The Vlog Combo bundles several unique wireless accessories that are not included in the standard package Frame Tap Remote: A wireless remote control featuring a live preview screen and joystick. It lets you view your shot, adjust zoom, tilt the gimbal, and start/stop recording when the camera is mounted on a tripod away from you. DJI Microphone: A wireless transmitter and receiver kit (such as the DJI Mic 3 or Mini Mic 2, varying slightly by region) complete with magnetic mounts, clips, and wind muffs for pro-grade audio. Magnetic Fill Light: A snap-on light accessory offering three distinct brightness levels and adjustable color temperatures (warm/cool) to enhance low-light facial exposures. Support Gear: A mini tripod, an extension handle with a 1/4-inch thread mount, dedicated magnetic charging cables, protective carrying cases, and wrist straps",
+    "images": [
+      "/product-images/69b219a89a028993648ce42d.webp",
+      "/product-images/c194f03a82961e4489c4bfcb.webp"
+    ],
+    "price": 264990,
+    "originalPrice": 264990,
+    "variants": []
+  },
+  {
+    "id": "1310cd81-ee2e-4925-99ad-0fb60b4cc154",
+    "slug": "google-pixel-6a-1310cd81-ee2e-4925-99ad-0fb60b4cc154",
+    "name": "GOOGLE PIXEL  6A",
+    "type": "Mobile",
+    "brand": "Google",
+    "condition": "Brand New",
+    "warranty": "Shop Warranty",
+    "status": "In Stock",
+    "description": ". 6.1'' OLED Display . Google Tensor Processor . 12.2MP Front Camera . 8MP Front Camera . 4410mAh  Battery . 6 GB RAM . 128GB Storage . 5G Support . Android OS . Fingerprint Sensor",
+    "images": [
+      "/product-images/aa8363cabf99208251de000b.webp",
+      "/product-images/83f55930c4efe8023001585d.webp",
+      "/product-images/fa7d320064d80efe16e47c3e.webp"
+    ],
+    "price": 63000,
+    "originalPrice": 0,
+    "variants": [
+      {
+        "label": "6GB / 128GB",
+        "price": 63000,
+        "originalPrice": 0,
+        "kokoAmount": 23595.505617977527,
+        "cardAmount": 65204.99999999999
+      }
+    ]
+  }
+]
