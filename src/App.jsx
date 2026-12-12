@@ -3,6 +3,7 @@ import HomeModern from './HomeModern.jsx';
 import ProductModern from './ProductModern.jsx';
 import HichMark from './HichMark.jsx';
 import Snowfall from './Snowfall.jsx';
+import KokoAmount from './KokoAmount.jsx';
 import { Search, ShoppingCart, Heart, UserRound, MapPin, Menu, X, ChevronDown, ChevronRight, Headphones, Truck, ShieldCheck, CreditCard, Phone, ArrowRight, SlidersHorizontal, Minus, Plus, Trash2, Facebook, Instagram, Check, Star, Grid2X2 } from 'lucide-react';
 import { PRODUCTS, CATEGORIES, money, categoryFor, categoryPath, productPath, getRoute, PHONE, WHATSAPP, ADDRESS } from './store.js';
 
@@ -21,7 +22,7 @@ function ProductCard({ product, add, favorite, toggleFavorite }) {
     <a className="card-image" href={productPath(product)} data-loading={!imageReady}>{imageFailed ? <span className="image-unavailable">Photo unavailable for {product.name}</span> : <img ref={imageRef} src={firstImage(product)} alt={product.name} loading="lazy" onLoad={() => setImageReady(true)} onError={() => { setImageFailed(true); setImageReady(true); }}/>}</a>
     <div className="card-body"><a href={productPath(product)} className="card-name">{product.name}</a><div className="card-brand">{product.brand || 'French Mobile'} · {product.condition}</div>
       <div className="price-line"><strong>{money(product.price)}</strong>{product.originalPrice > product.price && <del>{money(product.originalPrice)}</del>}</div>
-      <div className="installment">or 3 × {money(product.variants[0]?.kokoAmount || product.price / 3)} with <b>KOKO</b></div>
+      <KokoAmount product={product} className="installment"/>
       <button className="card-button" disabled={!stock(product)} onClick={() => add(product, 0)}><ShoppingCart size={17} /> {stock(product) ? 'Add to cart' : 'Out of stock'}</button>
     </div>
   </article>;

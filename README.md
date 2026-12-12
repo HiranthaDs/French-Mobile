@@ -2,7 +2,7 @@
 
 React storefront for French Mobile, built with Vite. The production build pre-renders every product and category page as HTML so crawlers can read product content, titles, descriptions, canonical URLs and structured data before JavaScript runs.
 
-The storefront uses an iPhone 17 Pro orange theme, the local `hero.mp4` video, photographic and icon based category cards, and a product detail layout with gallery, variant selection, installment information and tabs.
+The storefront uses an orange theme, the local `hero.mp4` video, photographic and icon based category cards, and a product detail layout with gallery, variant selection, installment information, tabs, and "You May Also Like" recommendations. The homepage highlights iPhone 18 Pro with an [Apple Newsroom image](https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/), while its availability is confirmed with the shop rather than assumed from the product Sheet.
 
 The homepage has crawlable local store details for Kollupitiya and Liberty Plaza. `public/french-mobile-kollupitiya-phone-shop.jpg` is the preferred 1200×630 image in Open Graph, Twitter and WebPage structured data. Search engines choose their own thumbnail; metadata cannot force its display. Snowfall is rendered only during December in the Asia/Colombo time zone.
 
@@ -19,7 +19,7 @@ npm run dev
 npm run build
 ```
 
-For Cloudflare Pages Git deployments, connect the `main` branch, set the build command to `npm run build`, the build output directory to `dist`, and the root directory to the repository root. The `.node-version` file pins Node.js 22.21.0 for the build. The production branch and build settings are configured in the Cloudflare Pages dashboard.
+The `main` branch is connected to Cloudflare Workers Builds. The build runs `npm run build` and deploys the static assets in `dist/`. The `.node-version` file pins Node.js 22.21.0. Build and deploy commands are configured in the Cloudflare dashboard.
 
 Deploy the **contents of `dist/`** at the root of `https://frenchmobiles.com/`. Do not deploy only the Vite source `index.html`; the pre-rendered pages live in `dist/`. The build pulls the published Google Sheet into `src/products.json`, then generates the homepage, seven category pages, product pages, two local landing pages, `robots.txt` and `sitemap.xml`. Run the build after product changes in the Sheet. If the Sheet is temporarily unavailable, the build uses the most recent product snapshot.
 
