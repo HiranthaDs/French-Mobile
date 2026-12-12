@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import HomeModern from './HomeModern.jsx';
 import ProductModern from './ProductModern.jsx';
-import HichMark from './HichMark.jsx';
+import Footer from './Footer.jsx';
 import Snowfall from './Snowfall.jsx';
+import WhatsAppIcon from './WhatsAppIcon.jsx';
 import KokoAmount from './KokoAmount.jsx';
-import { Search, ShoppingCart, Heart, UserRound, MapPin, Menu, X, ChevronDown, ChevronRight, Headphones, Truck, ShieldCheck, CreditCard, Phone, ArrowRight, SlidersHorizontal, Minus, Plus, Trash2, Facebook, Instagram, Check, Star, Grid2X2 } from 'lucide-react';
+import { Search, ShoppingCart, Heart, UserRound, MapPin, Menu, X, ChevronDown, ChevronRight, Headphones, Truck, ShieldCheck, CreditCard, Phone, ArrowRight, SlidersHorizontal, Minus, Plus, Trash2, Check, Star, Grid2X2 } from 'lucide-react';
 import { PRODUCTS, CATEGORIES, money, categoryFor, categoryPath, productPath, getRoute, PHONE, WHATSAPP, ADDRESS } from './store.js';
 
 const readCart = () => { try { return JSON.parse(localStorage.getItem('french_mobile_cart_v2') || '[]').map(item => { const product = PRODUCTS.find(p => p.id === item.id); return product ? { ...item, image: product.images[0] || '', path: productPath(product) } : item; }); } catch { return []; } };
@@ -68,8 +69,10 @@ export default function App({ pathname }) {
   const [suggestOpen, setSuggestOpen] = useState(false);
   const [notice, setNotice] = useState('');
   const [snowSeason, setSnowSeason] = useState(false);
+  const [footerVisible, setFooterVisible] = useState(false);
   useEffect(() => { setCart(readCart()); try { setFavorite(JSON.parse(localStorage.getItem('french_mobile_favorites') || '[]')); } catch {} }, []);
   useEffect(() => { setSnowSeason(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Colombo', month: 'numeric' }).format(new Date()) === '12'); }, []);
+  useEffect(() => { const footer = document.querySelector('.banana-footer'); if (!footer) return; const observer = new IntersectionObserver(([entry]) => setFooterVisible(entry.isIntersecting)); observer.observe(footer); return () => observer.disconnect(); }, []);
   useEffect(() => { if (typeof window !== 'undefined') localStorage.setItem('french_mobile_cart_v2', JSON.stringify(cart)); }, [cart]);
   useEffect(() => { if (typeof window !== 'undefined') localStorage.setItem('french_mobile_favorites', JSON.stringify(favorite)); }, [favorite]);
   const add = (product, variantIndex = 0, qty = 1) => {
@@ -82,6 +85,9 @@ export default function App({ pathname }) {
   const toggleFavorite = id => setFavorite(items => items.includes(id) ? items.filter(x => x !== id) : [...items, id]);
   const suggestions = search.trim().length > 1 ? PRODUCTS.filter(p => `${p.name} ${p.brand}`.toLowerCase().includes(search.toLowerCase())).slice(0,5) : [];
   const cartCount = cart.reduce((n,i) => n+i.qty,0);
+  const whatsappText = route.kind === 'product' && route.product
+    ? `Hi French Mobile, is ${route.product.name} available? https://frenchmobiles.com${productPath(route.product)}`
+    : 'Hi French Mobile, I have a question about your products.';
   const searchSubmit = e => { e.preventDefault(); window.location.href = `/shop/?search=${encodeURIComponent(search.trim())}`; };
   return <div className="site-shell"><div className="top-utility"><div className="wrap"><span><MapPin size={13}/> 1st Floor, Liberty Plaza, Kollupitiya</span><nav><a href="/phone-shop-liberty-plaza/">Store Locator</a><a href={`tel:${PHONE}`}>Call 070 748 4242</a><a href="/shop/">Shop</a></nav></div></div>
     <header className="site-header">
@@ -105,7 +111,8 @@ export default function App({ pathname }) {
     {route.kind === 'product' && <ProductModern product={route.product} add={add} favorite={favorite} toggleFavorite={toggleFavorite}/>}
     {route.kind === 'cart' && <CartPage cart={cart} updateCart={updateCart} removeCart={removeCart}/>}
     {route.kind === 'local' && <LocalPage place={route.place} add={add} favorite={favorite} toggleFavorite={toggleFavorite}/>}
-    <footer className="footer"><div className="wrap footer-grid"><div><img className="footer-logo" src="/logo.png" alt="French Mobile"/><p>Your destination for mobile phones and everyday tech in Liberty Plaza, Colombo 03.</p><div className="socials"><a href="https://www.facebook.com/Frenchmobileshop/" aria-label="Facebook" target="_blank" rel="noreferrer"><Facebook size={19}/></a><a href="https://www.instagram.com/french_mobile_lk/" aria-label="Instagram" target="_blank" rel="noreferrer"><Instagram size={19}/></a></div></div><div><h3>Shop</h3>{CATEGORIES.map(c => <a key={c} href={categoryPath(c)}>{c}</a>)}</div><div><h3>Helpful links</h3><a href="/shop/">All products</a><a href="/phone-shop-kollupitiya/">Phone shop in Kollupitiya</a><a href="/phone-shop-liberty-plaza/">Visit Liberty Plaza</a><a href="/cart/">Your cart</a></div><div><h3>Contact us</h3><p>{ADDRESS}</p><a href={`tel:${PHONE}`}>070 748 4242</a><a href="mailto:frenchmobilelk@gmail.com">frenchmobilelk@gmail.com</a><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noreferrer">Chat on WhatsApp</a></div></div><div className="footer-bottom wrap"><span>© {new Date().getFullYear()} French Mobile. All rights reserved.</span><span>Liberty Plaza · Kollupitiya · Colombo</span></div><div className="developer-footer wrap"><span className="developer-label">DEVELOPED BY</span><a className="developer-logo" href="https://www.hichweb.com/" target="_blank" rel="noreferrer"><HichMark/></a><div className="developer-details"><strong>HICH Web Development</strong><a href="https://www.hichweb.com/" target="_blank" rel="noreferrer">www.hichweb.com</a><a href="tel:0714112113">071 411 2113</a></div></div></footer>
+    <Footer/>
+    {!footerVisible && <a className={`floating-whatsapp ${notice ? 'with-toast' : ''}`} href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(whatsappText)}`} target="_blank" rel="noopener noreferrer" aria-label="Chat with French Mobile on WhatsApp"><WhatsAppIcon size={24}/><span>WhatsApp</span></a>}
     {notice && <div className="toast"><Check size={18}/>{notice}<a href="/cart/">View cart</a></div>}
     {snowSeason && <Snowfall/>}
     <div className="mobile-bottom"><a href="/"><Grid2X2/>Home</a><a href="/shop/"><Search/>Shop</a><a href="/phone-shop-liberty-plaza/"><MapPin/>Visit</a><a href="/cart/"><ShoppingCart/>Cart {cartCount > 0 && <b>{cartCount}</b>}</a></div>
